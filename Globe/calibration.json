@@ -1,0 +1,12 @@
+[
+{"name":"Sahul","center":[140,-22],"anchors":[["SW Australia",115,-34,649,838],["Tasmania",147,-42,1094,875],["South Island",170,-44,1385,909],["North Cape NZ",173,-34.5,1413,765],["New Guinea highlands",144,-6,953,272]]},
+{"name":"North America","center":[-100,40],"anchors":[["Florida",-81,26,1137,912],["Baja south",-110,23,681,962],["Yucatan",-89,21,1023,962],["Bonneville",-113,40.5,618,675],["Lahontan",-119,40,545,662]]},
+{"name":"Patagonia","center":[-64,-40],"anchors":[["Cape Horn",-67,-56,971,831],["Falklands",-59,-51.7,1067,761],["Rio de la Plata",-57,-35,1170,288],["Valdes",-64,-42.5,1050,506],["Santiago",-70.7,-33.5,870,267]]},
+{"name":"East Asia","center":[124,35],"anchors":[["Southern India",77.5,8,232,958],["Lake Baikal",108,53,661,228],["Hokkaido",143,43.5,1156,337],["Tokyo",140,36,1169,496],["Kyushu",131,33,1052,559],["Luzon",121,16,949,939]]},
+{"name":"North Atlantic wide","center":[-40,50],"anchors":[["Iberia",-5,40,1215,711],["Florida",-81,26,743,599],["Gulf of Mexico",-91,25,706,560],["Morocco",-7,31,1225,775],["NE Brazil",-36,-6,850,899],["Alps",10,46,1270,656]]},
+{"name":"North Atlantic rolled","center":[-45,49],"anchors":[["Iberia",-5,40,1102,236],["Florida",-81,26,1110,884],["Gulf of Mexico",-91,25,1057,925],["Western Sahara",-13,25,1307,242],["Baja",-112,27,919,965],["Alps",10,46,1063,151]]},
+{"name":"Europe","center":[40,56],"anchors":[["Caspian south",52,37,1500,645],["Black Sea",34,43,1318,758],["Crete",25,35,1250,958],["Iceland",-19,65,667,694],["Greenland tip",-44,60,499,751],["India tip",77.5,8,1953,566],["Hormuz",56.4,26.6,1739,677]]},
+{"name":"Beringia","center":[-150,54],"anchors":[["Baja tip",-110,23,1420,666],["Lahontan",-119,40,1247,547],["Bonneville",-113,40.5,1291,507],["Alaska peninsula",-160,55,833,487],["Kamchatka tip",157,51,523,512],["Gulf of California",-112,28,1380,623]]},
+{"name":"Asia and Arabia","center":[65,25],"anchors":[["India tip",77.5,8,1081,715],["Sri Lanka",80.8,7.5,1120,716],["Aden",45,13,735,638],["Sinai",34,28,688,451],["Aral",60,45,931,311],["Caspian south",52,37,853,383],["Madagascar",47,-19,773,920]]},
+{"name":"Africa and Arabia","center":[28,20],"anchors":[["Aden",45,13,1240,651],["Sinai",34,28,1083,399],["Victoria",33,-1,1081,860],["Caspian south",52,37,1298,209],["Aral",60,45,1330,70],["Lake Chad",14,13,765,637],["Gibraltar",-5.6,36,561,231]]}
+]
