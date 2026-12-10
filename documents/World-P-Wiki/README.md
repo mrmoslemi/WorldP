@@ -6,6 +6,7 @@ A prehistoric civilization, eight peoples, and a history that eventually converg
 - [Regions](Regions.md) — the lands surrounding the rift and their frontiers
 - [Peoples and voyages](Peoples-and-voyages.md) — the eight peoples premise and routes of contact
 - [Timeline](Timeline.md) — the story’s timescale, fire motif and Book 1 map date
+- [Bestiary](Bestiary/README.md) — thirteen animal profiles with individual portraits and atlas habitats
 - [Names](Names.md) — spellings, ambiguous terms and series title candidates
 - [Sources and open questions](Sources.md) — coverage, map status and decisions to recover
 
