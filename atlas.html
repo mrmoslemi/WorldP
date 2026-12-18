@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1" />
+    <title>The Whispering Flames · Eleven realms</title>
+    <link rel="icon" href="data:," />
+    <!-- Reload the shared map modules together on existing atlas servers. -->
+    <script>
+      if (top === self) location.replace('./#atlas' + (location.hash ? '/' + location.hash.slice(1) : ''))
+    </script>
+    <script type="importmap">
+      {
+        "imports": {
+          "./studio/atlas-data.js": "./studio/atlas-data.js?edition=voyages",
+          "./studio/cartography.js": "./studio/cartography.js?edition=layers",
+          "./studio/display-field.js": "./studio/display-field.js?edition=layers",
+          "./studio/navigation.js": "./studio/navigation.js?edition=fleet",
+          "./studio/clouds.js": "./studio/clouds.js?edition=layers",
+          "./studio/globe-view.js": "./studio/globe-view.js?edition=layers",
+          "./studio/globe-terrain.js": "./studio/globe-terrain.js?edition=roads",
+          "./studio/voyage-labels.js": "./studio/voyage-labels.js?edition=fleet",
+          "./studio/sailing.js": "./studio/sailing.js?edition=fleet",
+          "./studio/explore.js": "./studio/explore.js?edition=fleet",
+          "./studio/figures.js": "./studio/figures.js?edition=layers",
+          "./studio/terrain-grid.js": "./studio/terrain-grid.js?edition=layers",
+          "./studio/glaciation.js": "./studio/glaciation.js?edition=layers",
+          "./studio/courts.js": "./studio/courts.js?edition=layers",
+          "./studio/provinces.js": "./studio/provinces.js?edition=layers",
+          "./studio/palaces.js": "./studio/palaces.js?edition=layers",
+          "./studio/wildlife.js": "./studio/wildlife.js?edition=layers",
+          "./studio/lakes.js": "./studio/lakes.js?edition=layers",
+          "./studio/lettering.js": "./studio/lettering.js?edition=layers",
+          "./studio/paleo.js": "./studio/paleo.js?edition=layers",
+          "./studio/planet-art.js": "./studio/planet-art.js?edition=roads",
+          "./studio/realms.js": "./studio/realms.js?edition=layers",
+          "./studio/roads.js": "./studio/roads.js?edition=roads",
+          "./studio/road-art.js": "./studio/road-art.js?edition=roads",
+          "./studio/road-guide.js": "./studio/road-guide.js?edition=roads",
+          "./studio/relief.js": "./studio/relief.js?edition=roads"
+        }
+      }
+    </script>
+    <link rel="stylesheet" href="studio/studio.css?edition=layers" />
+    <link rel="stylesheet" href="studio/navigation.css?edition=fleet" />
+  </head>
+  <body style="margin: 0; overflow: hidden; background: #171e20">
+    <canvas id="world" aria-label="The Whispering Flames · Explore the eleven realms in 3D"></canvas>
+    <svg id="lettering" aria-hidden="true"></svg>
+    <div id="labels"></div>
+    <div id="ui"></div>
+    <script type="module" src="studio/app.js?edition=fleet"></script>
+  </body>
+</html>

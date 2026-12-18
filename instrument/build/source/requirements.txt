@@ -1,0 +1,10 @@
+numpy
+trimesh
+manifold3d
+mapbox-earcut
+shapely
+ezdxf
+scipy
+reportlab
+Pillow
+pypdfium2

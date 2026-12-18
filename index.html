@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0c161b" />
+    <title>The First Age · The Whispering Flames</title>
+    <link rel="icon" href="folio/emblem.svg" />
+    <link rel="stylesheet" href="folio/folio.css?edition=sun-globe" />
+    <link
+      rel="preload"
+      href="studio/vendor/eb-garamond-latin-500-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="music/score.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="wrap">
+        <a class="brand" href="#home" aria-label="The Whispering Flames home"
+          ><img src="folio/emblem.svg" alt="" />The Whispering Flames</a
+        >
+        <nav id="main-nav" aria-label="Main"></nav>
+        <div class="tools">
+          <button id="score-toggle" popovertarget="score" aria-label="Music and playlists" title="Music and playlists">
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true">
+              <path d="M8 17V6L20 3v12M8 10l12-3"/><ellipse cx="5" cy="17" rx="3" ry="2.5"/><ellipse cx="17" cy="15" rx="3" ry="2.5"/>
+            </svg>
+          </button>
+          <button id="sound" aria-label="Sound effects" aria-pressed="true">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 9h4l5-4v14l-5-4H3Z"/>
+              <path class="waves" d="M16 9q3 3 0 6M19 6q6 6 0 12"/>
+              <path class="mute" d="m16 10 5 5m0-5-5 5"/>
+            </svg>
+          </button>
+          <button
+            id="open-search"
+            aria-label="Search The Whispering Flames"
+            aria-keyshortcuts="/ Meta+k Control+k"
+          ></button>
+          <a id="saved" href="#saved" aria-label="Saved entries"></a>
+          <button id="open-menu" aria-label="Menu" aria-expanded="false" aria-controls="main-nav"></button>
+        </div>
+      </div>
+    </header>
+    <aside popover id="score" aria-label="Background music">
+      <div class="score-cover">
+        <button popovertarget="score" popovertargetaction="hide" aria-label="Close music panel">×</button>
+        <span id="score-place"></span><strong id="score-title" aria-live="polite"></strong>
+      </div>
+      <audio preload="none"></audio>
+      <div class="score-controls">
+        <div class="score-line">
+          <button id="score-back" aria-label="Previous track">Ⅰ◀</button>
+          <button id="score-play" aria-label="Play music">▶</button>
+          <button id="score-next" aria-label="Next track">▶Ⅰ</button>
+          <button id="score-loop" aria-pressed="false">Repeat</button>
+          <input id="score-volume" type="range" min="0" max="1" step=".01" aria-label="Music volume">
+        </div>
+        <div class="score-line"><time>0:00</time><input type="range" id="score-seek" min="0" step=".1" aria-label="Track position"><time></time></div>
+        <div class="score-line"><label for="score-list">Playlist</label><select id="score-list"></select><a href="music/index.html" target="_blank" rel="noopener">Full player ↗</a></div>
+        <label class="score-follow"><input type="checkbox" id="score-follow" checked> Follow the page and realm</label>
+        <div id="score-error" role="status"></div>
+      </div>
+      <div id="score-queue"></div>
+    </aside>
+    <script defer src="music/library.js"></script>
+    <script defer src="music/source.js"></script>
+    <script defer src="music/score.js"></script>
+    <main id="view" tabindex="-1">
+      <div class="wrap page"><p>Opening The Whispering Flames…</p></div>
+    </main>
+    <footer>
+      <div class="wrap">
+        <a href="#home"><img src="folio/emblem.svg" alt="" />The Whispering Flames</a><a href="#origins">Sources</a
+        ><a href="#timeline">Timeline</a>
+      </div>
+    </footer>
+    <dialog id="finder" aria-label="Search The Whispering Flames">
+      <div>
+        <label
+          ><i></i
+          ><input
+            id="search-field"
+            autofocus
+            type="search"
+            placeholder="Search realms, characters, places…"
+            aria-label="Search all entries" /><button id="close-search" aria-label="Close search"></button
+        ></label>
+        <div id="results"></div>
+      </div>
+    </dialog>
+    <script type="module" src="folio/app.js?edition=sun-globe"></script>
+  </body>
+</html>

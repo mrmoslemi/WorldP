@@ -1,0 +1,766 @@
+{
+ "vs1_58.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/1st%20Violins/1st-violins-stc-rr1-a%233.wav",
+  "c1f32e93925dcf513557a66a52b69c8c070413c9"
+ ],
+ "vs1_70.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/1st%20Violins/1st-violins-stc-rr1-a%234.wav",
+  "4fd4ec13703dc0da8406cb825a6d6b751ea4d9f5"
+ ],
+ "vs1_61.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/1st%20Violins/1st-violins-stc-rr1-c%234.wav",
+  "630492474f7784ab2d7025b18a99dbf1897b3da2"
+ ],
+ "vs1_73.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/1st%20Violins/1st-violins-stc-rr1-c%235.wav",
+  "cde89813432205c6630402b116d6adaf399997fa"
+ ],
+ "vs1_64.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/1st%20Violins/1st-violins-stc-rr1-e4.wav",
+  "b7e042f05c359a4d6acfc1684b95bb59671ada1c"
+ ],
+ "vs1_76.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/1st%20Violins/1st-violins-stc-rr1-e5.wav",
+  "931e05dc648bd5d54ad76f481e7c5ca93f973004"
+ ],
+ "vs1_55.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/1st%20Violins/1st-violins-stc-rr1-g3.wav",
+  "bcc3d4fa88bef713d246dbc54d3ab7652e4a819f"
+ ],
+ "vs1_67.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/1st%20Violins/1st-violins-stc-rr1-g4.wav",
+  "ab654a5fc356849385ada6d0497df6d540a485c2"
+ ],
+ "vs2_58.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/1st%20Violins/1st-violins-stc-rr2-a%233.wav",
+  "e727fd9ff5cdf9b076536b48e13bce259fb7b781"
+ ],
+ "vs2_70.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/1st%20Violins/1st-violins-stc-rr2-a%234.wav",
+  "c381038e921d110ffe0539e576aa199b6acbac00"
+ ],
+ "vs2_61.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/1st%20Violins/1st-violins-stc-rr2-c%234.wav",
+  "1e4f85227c850e728d62a1e0a4c35576ef9b3fcb"
+ ],
+ "vs2_73.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/1st%20Violins/1st-violins-stc-rr2-c%235.wav",
+  "c90a989510e40d5ef9d3f5c32a2909e8e2cf359c"
+ ],
+ "vs2_64.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/1st%20Violins/1st-violins-stc-rr2-e4.wav",
+  "5aeeb47af98d217a713cf91cd363ea66aa11cc15"
+ ],
+ "vs2_76.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/1st%20Violins/1st-violins-stc-rr2-e5.wav",
+  "d5795d8a4de101ec24b256cd670254aec9558ae8"
+ ],
+ "vs2_55.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/1st%20Violins/1st-violins-stc-rr2-g3.wav",
+  "560ae05ae625226e283ca16405eb2f58aeb4f70c"
+ ],
+ "vs2_67.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/1st%20Violins/1st-violins-stc-rr2-g4.wav",
+  "980d25bf855e838a6b7b24929a9c6b7f075214ce"
+ ],
+ "vn_58.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/1st%20Violins/1st-violins-sus-a%233.wav",
+  "936da4822e78605acf43839e0fd9114299b56198"
+ ],
+ "vn_70.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/1st%20Violins/1st-violins-sus-a%234.wav",
+  "06d3322b56d1bd075e008bdedf4b7d4557412781"
+ ],
+ "vn_82.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/1st%20Violins/1st-violins-sus-a%235.wav",
+  "ccbe34ca35f69e2fbb8cbe093ff39e4bcf90d789"
+ ],
+ "vn_61.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/1st%20Violins/1st-violins-sus-c%234.wav",
+  "cf85c9272ed71d4dc4facec0ad83dbf05b983094"
+ ],
+ "vn_73.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/1st%20Violins/1st-violins-sus-c%235.wav",
+  "33d0ad207fb80b90b097b61546d89a982f1cd5f9"
+ ],
+ "vn_64.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/1st%20Violins/1st-violins-sus-e4.wav",
+  "6ae25a4da74bc41b0d02becdb032932da3a46f94"
+ ],
+ "vn_76.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/1st%20Violins/1st-violins-sus-e5.wav",
+  "1b3b23411c34de89648964708d26eb9a0bde773d"
+ ],
+ "vn_55.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/1st%20Violins/1st-violins-sus-g3.wav",
+  "091e34634fbbb67c8f65e27d2cf9009487301bdb"
+ ],
+ "vn_67.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/1st%20Violins/1st-violins-sus-g4.wav",
+  "27125667975e3e750a67c9365a3b159c5e631fd9"
+ ],
+ "vn_79.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/1st%20Violins/1st-violins-sus-g5.wav",
+  "d9a2b3844c2222a544dbdb6ea98d37dbdcd94ee5"
+ ],
+ "trm_70.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/1st%20Violins/1st-violins-trm-a%234.wav",
+  "1c78c1cd7f86026b1895d8dd28e07a2d0b9a839e"
+ ],
+ "trm_61.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/1st%20Violins/1st-violins-trm-c%234.wav",
+  "8f65893b8b73aa641bde68499592dc2db6cb4f8b"
+ ],
+ "trm_73.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/1st%20Violins/1st-violins-trm-c%235.wav",
+  "ed5f8b7e7970aa98fd4224895504ba5a19a56259"
+ ],
+ "trm_64.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/1st%20Violins/1st-violins-trm-e4.wav",
+  "7dd933c1a966dc70fbc852fb179a6b245cfe3eff"
+ ],
+ "trm_76.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/1st%20Violins/1st-violins-trm-e5.wav",
+  "4435d3b21948548484418a7fd5213df373ea45d8"
+ ],
+ "trm_67.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/1st%20Violins/1st-violins-trm-g4.wav",
+  "b1d1197fb0b1a16c0d7ea7d12242e640cadb2d1e"
+ ],
+ "trm_79.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/1st%20Violins/1st-violins-trm-g5.wav",
+  "6150cda16a7a635125fa12b14beb3a774de112ed"
+ ],
+ "vn2_58.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/2nd%20Violins/2nd-violins-sus-a%233.wav",
+  "09e2ae2a4aff02f57da467ffc2e5d5ea27668630"
+ ],
+ "vn2_70.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/2nd%20Violins/2nd-violins-sus-a%234.wav",
+  "ea2777916cac3fbc3746f07a9717cf15a512b773"
+ ],
+ "vn2_61.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/2nd%20Violins/2nd-violins-sus-c%234.wav",
+  "df089897dfc9aa5d069b225bec0162a2fc99facd"
+ ],
+ "vn2_73.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/2nd%20Violins/2nd-violins-sus-c%235.wav",
+  "257132d6f52f14061403edf77901ba30af97b73f"
+ ],
+ "vn2_64.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/2nd%20Violins/2nd-violins-sus-e4.wav",
+  "ee89c7412ebd52e7bfd6b283f98ef550021190f1"
+ ],
+ "vn2_76.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/2nd%20Violins/2nd-violins-sus-e5.wav",
+  "ae85b6cad0259d75f24da324e2fe50cc1d6f43b0"
+ ],
+ "vn2_55.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/2nd%20Violins/2nd-violins-sus-g3.wav",
+  "b976a7f9fe2320992a4108bf9401d54a000dc289"
+ ],
+ "vn2_67.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/2nd%20Violins/2nd-violins-sus-g4.wav",
+  "534f8f3447c534816f21c895c5447bfc57e15cc0"
+ ],
+ "db_33.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Basses/basses-sus-a1.wav",
+  "8ef106cf7bcb467b2dae8cbfb49bb3b87e8eafe6"
+ ],
+ "db_36.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Basses/basses-sus-c2.wav",
+  "2c0d552c3ac388964b84f9491131bc3b6fce2739"
+ ],
+ "db_27.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Basses/basses-sus-d%231.wav",
+  "adddade13a7012928d53b89ca383c6126c225e03"
+ ],
+ "db_39.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Basses/basses-sus-d%232.wav",
+  "410fd32679322120358c25d7e3e0d7d7a21d61ae"
+ ],
+ "db_30.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Basses/basses-sus-f%231.wav",
+  "4b054c3d2db0fb853b394039d139ea177ca45386"
+ ],
+ "db_42.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Basses/basses-sus-f%232.wav",
+  "dc8e6f5f93a8f6be829b78a326650fb7b27d3810"
+ ],
+ "cs1_45.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Celli/celli-stc-rr1-a2.wav",
+  "cec917478820f4163ff9e6ce866963beed5c417a"
+ ],
+ "cs1_57.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Celli/celli-stc-rr1-a3.wav",
+  "d5de8e639a814c80c2570a82461d140af295bb44"
+ ],
+ "cs1_36.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Celli/celli-stc-rr1-c2.wav",
+  "407687da539e8f9793a0194a3f2a978b4805a1bb"
+ ],
+ "cs1_48.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Celli/celli-stc-rr1-c3.wav",
+  "65f40838aa686c124f5b30f6e494d9f1bda468e1"
+ ],
+ "cs1_39.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Celli/celli-stc-rr1-d%232.wav",
+  "c640550df2243373c203d7b8b49b20517b03d8a4"
+ ],
+ "cs1_51.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Celli/celli-stc-rr1-d%233.wav",
+  "1226a27d648d07b1febc155073bf792a2fc56878"
+ ],
+ "cs1_42.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Celli/celli-stc-rr1-f%232.wav",
+  "90b101471c15d0467164b2bab92e7f053cd79e6c"
+ ],
+ "cs1_54.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Celli/celli-stc-rr1-f%233.wav",
+  "c00c9527d1acb22870cba1ea54f91116fd9b8a86"
+ ],
+ "cs2_45.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Celli/celli-stc-rr2-a2.wav",
+  "fb8c9fa46cf3f5ac9990653dacf872e37b261f0b"
+ ],
+ "cs2_57.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Celli/celli-stc-rr2-a3.wav",
+  "cf978e02aa08655199f58ac2d3dd5e1674385a1f"
+ ],
+ "cs2_36.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Celli/celli-stc-rr2-c2.wav",
+  "385bbca0440def640613e846c963cca4d3525d87"
+ ],
+ "cs2_48.flac": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Celli/celli-stc-rr2-c3.flac",
+  "16ad8fc1cc1b4a27cc111e5ec694a3c6b1095852"
+ ],
+ "cs2_39.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Celli/celli-stc-rr2-d%232.wav",
+  "ef702739638a0d90cabc3cd8dd7fa8753b103ba4"
+ ],
+ "cs2_51.flac": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Celli/celli-stc-rr2-d%233.flac",
+  "28e589ba49f40eda7161e4cf4b8ece2b079dac16"
+ ],
+ "cs2_42.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Celli/celli-stc-rr2-f%232.wav",
+  "3df5d3316c9f9e98a3b524743893ba87f727675d"
+ ],
+ "cs2_54.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Celli/celli-stc-rr2-f%233.wav",
+  "3e77be7fb8d8440d3cb10a3f0031860bc7b4b6e7"
+ ],
+ "vc_45.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Celli/celli-sus-a2.wav",
+  "c59cbcc72066cae9d3e8f67a2188207c9e6d96c7"
+ ],
+ "vc_57.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Celli/celli-sus-a3.wav",
+  "35cf84746e34ec0b1c0fc7a969b00fc881926f36"
+ ],
+ "vc_36.flac": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Celli/celli-sus-c2.flac",
+  "fa1bb708489f82826d21b62165cabf3550732f4f"
+ ],
+ "vc_48.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Celli/celli-sus-c3.wav",
+  "51c32c32d0fb1fa800d5d7243890f828ca4b65d7"
+ ],
+ "vc_60.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Celli/celli-sus-c4.wav",
+  "201aeb7081d7f2fc3534dff668913756f075368b"
+ ],
+ "vc_39.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Celli/celli-sus-d%232.wav",
+  "9f4d43577aa1d40ebe967ab050a159df63d5e4d7"
+ ],
+ "vc_51.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Celli/celli-sus-d%233.wav",
+  "9a40187c32d4f33a5b372a3e876fba061d229e91"
+ ],
+ "vc_63.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Celli/celli-sus-d%234.wav",
+  "dfc7e4c7248cd4b8e6ea461fa77d956415d64d15"
+ ],
+ "vc_42.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Celli/celli-sus-f%232.wav",
+  "515902738e3b3d9a8de6e78cb84717d429ad37cc"
+ ],
+ "vc_54.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Celli/celli-sus-f%233.wav",
+  "9157d816e7bdd639b104e04eb26e453eb14d0123"
+ ],
+ "cf_70.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Chorus/chorus-female-a%234.wav",
+  "e162490e973204304302f9e5b42d43c69af515e9"
+ ],
+ "cf_69.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Chorus/chorus-female-a4.wav",
+  "2ff3fd14023d427eb6b71838b97ec8b41e94653b"
+ ],
+ "cf_81.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Chorus/chorus-female-a5.wav",
+  "59f0cc75a0fa34883d338161d9e3eab1e32a9ce2"
+ ],
+ "cf_72.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Chorus/chorus-female-c5.wav",
+  "0584569d67442b05b217f16aec5fff4d88445636"
+ ],
+ "cf_74.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Chorus/chorus-female-d5.wav",
+  "57988546a962c496c18714b767b2f4fbcab9b0b7"
+ ],
+ "cf_77.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Chorus/chorus-female-f5.wav",
+  "7317938c63a1c159f68c380a25118912819ac31d"
+ ],
+ "cf_79.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Chorus/chorus-female-g5.wav",
+  "d87882d205544ef3d11a5ef094571c78a780408e"
+ ],
+ "cm_58.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Chorus/chorus-male-a%233.wav",
+  "6122f21a620d78cef49d47275793fc5fe3c82b55"
+ ],
+ "cm_57.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Chorus/chorus-male-a3.wav",
+  "43826fd98f18df5c75e4a4e240788cb07cabf03f"
+ ],
+ "cm_48.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Chorus/chorus-male-c3.wav",
+  "19447b6ae95c3488d8ec2ed82618daa70bd307e0"
+ ],
+ "cm_60.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Chorus/chorus-male-c4.wav",
+  "79d844ec618f2dc90964dadabd3a8a7e6d1b8952"
+ ],
+ "cm_50.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Chorus/chorus-male-d3.wav",
+  "d57b1dbb15cb68272beb11b426f6cbd790c0c2d1"
+ ],
+ "cm_53.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Chorus/chorus-male-f3.wav",
+  "c7c57d5e148411729630fdcdfcfaec1d80671348"
+ ],
+ "cm_55.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Chorus/chorus-male-g3.wav",
+  "ee7366a0665ce3e31e60e5b9b13c8e78a7963da8"
+ ],
+ "hp_45.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Harp/harp-a2.wav",
+  "51403172e932e563cc81f09f414c659280ad1ce3"
+ ],
+ "hp_57.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Harp/harp-a3.wav",
+  "d11e00aa25b61298c92cbc86341dee7f2e553615"
+ ],
+ "hp_69.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Harp/harp-a4.wav",
+  "6812b4c1e644d11b54371102b9cac7e90ac81033"
+ ],
+ "hp_81.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Harp/harp-a5.wav",
+  "bd31fb83d0a8768fda80acac121eeddbc7846a25"
+ ],
+ "hp_48.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Harp/harp-c3.wav",
+  "2ac498a1cd5308475b22ce7ad2264e95351f8d7c"
+ ],
+ "hp_60.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Harp/harp-c4.wav",
+  "02465573a5a7158a8790a2b937589d0cf4822b99"
+ ],
+ "hp_72.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Harp/harp-c5.wav",
+  "83b9055ed7680373adb7047cfbe0bd1a513052f6"
+ ],
+ "hp_84.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Harp/harp-c6.wav",
+  "1dad221212e321e167281056538dfddbd73c4a59"
+ ],
+ "hp_51.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Harp/harp-d%233.wav",
+  "e246d0d4398f2961a70ad607a59548c124ca8c6d"
+ ],
+ "hp_63.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Harp/harp-d%234.wav",
+  "31ccb7708b0e5793bf4146c2c5ea8f3e7ddc96bb"
+ ],
+ "hp_75.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Harp/harp-d%235.wav",
+  "9d7ba37e8e5f634410a3bfd7f2d8cf8840a8ebe6"
+ ],
+ "hp_54.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Harp/harp-f%233.wav",
+  "b2ac963af49f1cb5216ff120815d9e61d29a8246"
+ ],
+ "hp_66.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Harp/harp-f%234.wav",
+  "1eaafe51b1a9b776a480806060bb1dbf4e91017e"
+ ],
+ "hp_78.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Harp/harp-f%235.wav",
+  "67a1579bcb181a052e63ea60b4e33efe791d71c3"
+ ],
+ "hf_46.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Horns/horns-sus-ff-a%232-PB-loop.wav",
+  "840fdd7c682c6107db8c68f524e736c0f72f28e2"
+ ],
+ "hf_58.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Horns/horns-sus-ff-a%233-PB-loop.wav",
+  "ffd282583dd70f2096a92b5507cf6e7ae7e9f81e"
+ ],
+ "hf_49.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Horns/horns-sus-ff-c%233-PB-loop.wav",
+  "ac04cf449379d66bbf5435f7fa1d620fe54bd321"
+ ],
+ "hf_61.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Horns/horns-sus-ff-c%234-PB-loop.wav",
+  "1745bf804e74f7c261553623832e097ee647c812"
+ ],
+ "hf_52.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Horns/horns-sus-ff-e3-PB-loop.wav",
+  "501b3eb641a66a57c56557290f8e03c44ed3d443"
+ ],
+ "hf_64.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Horns/horns-sus-ff-e4-PB-loop.wav",
+  "2cf9fd2c860de86a3c8465c797837846d8306875"
+ ],
+ "hf_43.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Horns/horns-sus-ff-g2-PB-loop.wav",
+  "40634897819061deae236f28c764eed9262b4920"
+ ],
+ "hf_55.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Horns/horns-sus-ff-g3-PB-loop.wav",
+  "bcb0db18eebff83fa4fde9bccf4b9c79695517aa"
+ ],
+ "hf_67.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Horns/horns-sus-ff-g4-PB-loop.wav",
+  "b1ca719fa34818bfe779f7fc48f302a824477ee3"
+ ],
+ "hn_46.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Horns/horns-sus-mp-a%232-PB-loop.wav",
+  "4a8f7c197694991938a0e3c8dea4898f8a8247f6"
+ ],
+ "hn_58.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Horns/horns-sus-mp-a%233-PB-loop.wav",
+  "d8ebb353af02d2d48b714d7fb8e9c0152761f736"
+ ],
+ "hn_49.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Horns/horns-sus-mp-c%233-PB-loop.wav",
+  "2c5ad82b78efd073ee7e13a70f64de9bffc5a61b"
+ ],
+ "hn_61.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Horns/horns-sus-mp-c%234-PB-loop.wav",
+  "293edb74d6fcb3a33511e36ed911bf55a915696a"
+ ],
+ "hn_52.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Horns/horns-sus-mp-e3-PB-loop.wav",
+  "c68cd0d99a9ed6ae1c1baa9e438ba459670562c4"
+ ],
+ "hn_64.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Horns/horns-sus-mp-e4-PB-loop.wav",
+  "7388d717befcbac3fa1ab54dced0ea6cb6b51938"
+ ],
+ "hn_43.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Horns/horns-sus-mp-g2-PB-loop.wav",
+  "212ee5ca391e1de943fe540b33fc5d7f40f12ddb"
+ ],
+ "hn_55.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Horns/horns-sus-mp-g3-PB-loop.wav",
+  "ad5376cbee4ebf2dfcfb45cf6b1688ee12bf3208"
+ ],
+ "hn_67.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Horns/horns-sus-mp-g4-PB-loop.wav",
+  "8008d3824d880f674b89ad39833e60bedbc8e835"
+ ],
+ "bass_drum-f.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Percussion/bass_drum-f.wav",
+  "aa0cde966d9819ed85caa0be74dd5f637cada067"
+ ],
+ "bass_drum-p.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Percussion/bass_drum-p.wav",
+  "809153193bf4878ab37827302b1e4617a792bc73"
+ ],
+ "bell_57.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Percussion/chimes-a3.wav",
+  "f7cfe508d7e89e5c02faca6670100966a1c9434f"
+ ],
+ "bell_60.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Percussion/chimes-c4.wav",
+  "89bdc7918ac4cd13b2e12866bc2d5ac9b32e4b6c"
+ ],
+ "bell_51.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Percussion/chimes-d%233.wav",
+  "872e621f2d72e0419fab33f904173a9c0b0c09e5"
+ ],
+ "bell_63.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Percussion/chimes-d%234.wav",
+  "cb1b4223c9c581dc75a6dc48435f1f92fdf3dbb8"
+ ],
+ "bell_54.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Percussion/chimes-f%233.wav",
+  "947ecfef93d691fc762633c3a43dc2d4e29aefa7"
+ ],
+ "bell_66.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Percussion/chimes-f%234.wav",
+  "5b0df32a56bf5ecab8a4b1ac0d1da0f5d5f6b22e"
+ ],
+ "cymbal_roll-a-mf.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Percussion/cymbal_roll-a-mf.wav",
+  "2eb96cd989a11572a6c19e250cef56fb832d5928"
+ ],
+ "tb_46.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Trombones/trombones-sus-a%232.wav",
+  "911a1f0aa58b1607fc49bf0638b5bd5f7cac6731"
+ ],
+ "tb_49.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Trombones/trombones-sus-c%233.wav",
+  "434504b693ecfa1581dfb9671a21dbd7ce8f99c6"
+ ],
+ "tb_40.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Trombones/trombones-sus-e2.wav",
+  "10d98c242f8921fdc4f3b3efa88163d75af73530"
+ ],
+ "tb_52.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Trombones/trombones-sus-e3.wav",
+  "8adcd42ee7f3b24d93a651bfaa971774c856af13"
+ ],
+ "tb_43.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Trombones/trombones-sus-g2.wav",
+  "1165dbae647ecf386af60d37a627e9f4f33dddb5"
+ ],
+ "tb_55.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Trombones/trombones-sus-g3.wav",
+  "3603bbb9a9e40c320d09bd0a7f85438dd8465357"
+ ],
+ "as1_57.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Violas/violas-stc-rr1-a3.wav",
+  "4351708f07083c9e413b515b38db096b2ed8926f"
+ ],
+ "as1_48.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Violas/violas-stc-rr1-c3.wav",
+  "8ee748c4e019b44e9e258823268423799ac23ccd"
+ ],
+ "as1_60.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Violas/violas-stc-rr1-c4.wav",
+  "d10ddd834e60202e564924e2bf815f6c5adbbd09"
+ ],
+ "as1_51.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Violas/violas-stc-rr1-d%233.wav",
+  "57d0db5ad33572c656975d576c73e1a3f00698c6"
+ ],
+ "as1_63.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Violas/violas-stc-rr1-d%234.wav",
+  "2e9afc746804e395b530400e001e74b8395f83e0"
+ ],
+ "as1_54.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Violas/violas-stc-rr1-f%233.wav",
+  "a3404fe7d3c330bcd482559ab56fa993abc29961"
+ ],
+ "as1_66.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Violas/violas-stc-rr1-f%234.wav",
+  "e5c2df8d16376e773c940c30062e3da8e25cefb7"
+ ],
+ "as2_57.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Violas/violas-stc-rr2-a3.wav",
+  "732177305b850ba8e8a6f46c26a43251644243ac"
+ ],
+ "as2_48.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Violas/violas-stc-rr2-c3.wav",
+  "1799ef2a1469c7994e6db3e450b782406950a44b"
+ ],
+ "as2_60.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Violas/violas-stc-rr2-c4.wav",
+  "4a3e598cf3aaca4388f9314f57383e0bdba1224d"
+ ],
+ "as2_51.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Violas/violas-stc-rr2-d%233.wav",
+  "fdc1afa29444966151cdefdbf0a45901e54515e6"
+ ],
+ "as2_63.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Violas/violas-stc-rr2-d%234.wav",
+  "15defd5a34e61d721a6f8b4cc520d7cda900168c"
+ ],
+ "as2_54.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Violas/violas-stc-rr2-f%233.wav",
+  "5e5f911f9eff509b25ebc94a15f047f4862ec9a2"
+ ],
+ "as2_66.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Violas/violas-stc-rr2-f%234.wav",
+  "8823ae480c6dca538a26a05b77b603d3e0fda8e4"
+ ],
+ "va_57.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Violas/violas-sus-a3.wav",
+  "b3f0f22783ca1ceee6257b3343ce8300fe1eaacd"
+ ],
+ "va_69.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Violas/violas-sus-a4.wav",
+  "c391aac73d464ee072f3c0c8b1e2210f6f523a55"
+ ],
+ "va_48.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Violas/violas-sus-c3.wav",
+  "e7766e2d9ebc388daaf807773d91c9cb0875838a"
+ ],
+ "va_60.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Violas/violas-sus-c4.wav",
+  "e6c2294ae8895256c3ecba3534e8fdc65ea96cba"
+ ],
+ "va_72.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Violas/violas-sus-c5.wav",
+  "ee447ae911b9fb42274977b2e8ab2de18a4913af"
+ ],
+ "va_51.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Violas/violas-sus-d%233.wav",
+  "b555fd628c659e776990595fa9b4e6a138ae05e1"
+ ],
+ "va_63.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Violas/violas-sus-d%234.wav",
+  "ee4c7efc00dfd4b148a60c5c9e901368679919c3"
+ ],
+ "va_54.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Violas/violas-sus-f%233.wav",
+  "96277d10f3e2e0761fd17e0fecedabcf00c7190f"
+ ],
+ "va_66.wav": [
+  "https://raw.githubusercontent.com/peastman/sso/825e240ee518103e11903c49f42983914ed713cc/Sonatina%20Symphonic%20Orchestra/Samples/Violas/violas-sus-f%234.wav",
+  "0de0a3132c3d9868c338c0e3bce9a778c498f095"
+ ],
+ "pn5_33.flac": [
+  "https://raw.githubusercontent.com/sfzinstruments/SalamanderGrandPiano/3382bf9496bba2486f5ab0de55a264d1dfc38404/Samples/A1v5.flac",
+  "12dfcdabc0b272ca6d3161b1ed9405ac66d199ab"
+ ],
+ "pn9_33.flac": [
+  "https://raw.githubusercontent.com/sfzinstruments/SalamanderGrandPiano/3382bf9496bba2486f5ab0de55a264d1dfc38404/Samples/A1v9.flac",
+  "a0ce1736d9018ab32740258def6e78cd914e47bb"
+ ],
+ "pn5_45.flac": [
+  "https://raw.githubusercontent.com/sfzinstruments/SalamanderGrandPiano/3382bf9496bba2486f5ab0de55a264d1dfc38404/Samples/A2v5.flac",
+  "72c9646dd84a8fbe115e77b18b37c1bc106bbe9b"
+ ],
+ "pn9_45.flac": [
+  "https://raw.githubusercontent.com/sfzinstruments/SalamanderGrandPiano/3382bf9496bba2486f5ab0de55a264d1dfc38404/Samples/A2v9.flac",
+  "8965cd9430b0e8a3759d37868d16ddbf9631307a"
+ ],
+ "pn5_57.flac": [
+  "https://raw.githubusercontent.com/sfzinstruments/SalamanderGrandPiano/3382bf9496bba2486f5ab0de55a264d1dfc38404/Samples/A3v5.flac",
+  "1daaa346f973a9ac486022e0535c9a4a143bbf03"
+ ],
+ "pn9_57.flac": [
+  "https://raw.githubusercontent.com/sfzinstruments/SalamanderGrandPiano/3382bf9496bba2486f5ab0de55a264d1dfc38404/Samples/A3v9.flac",
+  "8b165d88124fd0f0ea6af9803aea411de54b7636"
+ ],
+ "pn5_69.flac": [
+  "https://raw.githubusercontent.com/sfzinstruments/SalamanderGrandPiano/3382bf9496bba2486f5ab0de55a264d1dfc38404/Samples/A4v5.flac",
+  "c64c25ca4f81346a4701083207b990d5c21f712e"
+ ],
+ "pn9_69.flac": [
+  "https://raw.githubusercontent.com/sfzinstruments/SalamanderGrandPiano/3382bf9496bba2486f5ab0de55a264d1dfc38404/Samples/A4v9.flac",
+  "7b9206eef6d8726847343a7e4246fbdf3bb07290"
+ ],
+ "pn5_81.flac": [
+  "https://raw.githubusercontent.com/sfzinstruments/SalamanderGrandPiano/3382bf9496bba2486f5ab0de55a264d1dfc38404/Samples/A5v5.flac",
+  "90acac06598bfabd4a1ce0a890288f83381562c0"
+ ],
+ "pn5_36.flac": [
+  "https://raw.githubusercontent.com/sfzinstruments/SalamanderGrandPiano/3382bf9496bba2486f5ab0de55a264d1dfc38404/Samples/C2v5.flac",
+  "ed5012311c0b9f53f5b86c7ea9dbde88d560781a"
+ ],
+ "pn9_36.flac": [
+  "https://raw.githubusercontent.com/sfzinstruments/SalamanderGrandPiano/3382bf9496bba2486f5ab0de55a264d1dfc38404/Samples/C2v9.flac",
+  "eaab3e071021f8b39eee01640256586593655538"
+ ],
+ "pn5_48.flac": [
+  "https://raw.githubusercontent.com/sfzinstruments/SalamanderGrandPiano/3382bf9496bba2486f5ab0de55a264d1dfc38404/Samples/C3v5.flac",
+  "c51aef18f9b305ec9a724247be7533b0138be275"
+ ],
+ "pn9_48.flac": [
+  "https://raw.githubusercontent.com/sfzinstruments/SalamanderGrandPiano/3382bf9496bba2486f5ab0de55a264d1dfc38404/Samples/C3v9.flac",
+  "63bf5f090d23dc96a66a98936a823cbcb859ec33"
+ ],
+ "pn5_60.flac": [
+  "https://raw.githubusercontent.com/sfzinstruments/SalamanderGrandPiano/3382bf9496bba2486f5ab0de55a264d1dfc38404/Samples/C4v5.flac",
+  "f2c8eaa8e01ff2b93a7f39cb1cf6280d25d74604"
+ ],
+ "pn9_60.flac": [
+  "https://raw.githubusercontent.com/sfzinstruments/SalamanderGrandPiano/3382bf9496bba2486f5ab0de55a264d1dfc38404/Samples/C4v9.flac",
+  "13d499beff71b525edc82520e5a717e7bbb7599b"
+ ],
+ "pn5_72.flac": [
+  "https://raw.githubusercontent.com/sfzinstruments/SalamanderGrandPiano/3382bf9496bba2486f5ab0de55a264d1dfc38404/Samples/C5v5.flac",
+  "8703666d2c69323e9bcfbb0d1f1aec8eeaf83c0c"
+ ],
+ "pn5_39.flac": [
+  "https://raw.githubusercontent.com/sfzinstruments/SalamanderGrandPiano/3382bf9496bba2486f5ab0de55a264d1dfc38404/Samples/D%232v5.flac",
+  "21a1d25e55810b1a175e7471c09c1e800c1ac2d0"
+ ],
+ "pn9_39.flac": [
+  "https://raw.githubusercontent.com/sfzinstruments/SalamanderGrandPiano/3382bf9496bba2486f5ab0de55a264d1dfc38404/Samples/D%232v9.flac",
+  "8f416ecf432a54aed860d1b0dda29905724fb34f"
+ ],
+ "pn5_51.flac": [
+  "https://raw.githubusercontent.com/sfzinstruments/SalamanderGrandPiano/3382bf9496bba2486f5ab0de55a264d1dfc38404/Samples/D%233v5.flac",
+  "f844a60324b2138682cb089f0eac21ebbd2a9b52"
+ ],
+ "pn9_51.flac": [
+  "https://raw.githubusercontent.com/sfzinstruments/SalamanderGrandPiano/3382bf9496bba2486f5ab0de55a264d1dfc38404/Samples/D%233v9.flac",
+  "5294b746e08a2bfdcf486527a95f33d003824974"
+ ],
+ "pn5_63.flac": [
+  "https://raw.githubusercontent.com/sfzinstruments/SalamanderGrandPiano/3382bf9496bba2486f5ab0de55a264d1dfc38404/Samples/D%234v5.flac",
+  "e5b25349b2f5909dc1d9bbd655aa8b900e3444d2"
+ ],
+ "pn5_75.flac": [
+  "https://raw.githubusercontent.com/sfzinstruments/SalamanderGrandPiano/3382bf9496bba2486f5ab0de55a264d1dfc38404/Samples/D%235v5.flac",
+  "d47e8942acc6802313234da0bc6cf12e0606a774"
+ ],
+ "pn5_42.flac": [
+  "https://raw.githubusercontent.com/sfzinstruments/SalamanderGrandPiano/3382bf9496bba2486f5ab0de55a264d1dfc38404/Samples/F%232v5.flac",
+  "ff6ae1c6f9b4bace00a575c54dd19e95cb8aff7d"
+ ],
+ "pn5_54.flac": [
+  "https://raw.githubusercontent.com/sfzinstruments/SalamanderGrandPiano/3382bf9496bba2486f5ab0de55a264d1dfc38404/Samples/F%233v5.flac",
+  "c78aa038ba0f883efad7e8259c478222728e3964"
+ ],
+ "pn5_66.flac": [
+  "https://raw.githubusercontent.com/sfzinstruments/SalamanderGrandPiano/3382bf9496bba2486f5ab0de55a264d1dfc38404/Samples/F%234v5.flac",
+  "451a1afc50c2f8f443733de815fc3b8289bee297"
+ ],
+ "pn5_78.flac": [
+  "https://raw.githubusercontent.com/sfzinstruments/SalamanderGrandPiano/3382bf9496bba2486f5ab0de55a264d1dfc38404/Samples/F%235v5.flac",
+  "811a0bd746be5314f4b278ebe16a9aea83182e9a"
+ ],
+ "cymbal-crash1_ff_rr1.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Percussion/cymbal-crash1_ff_rr1.wav",
+  "2c25cd11c6f8d8c1dbec501fd1c693aa6739c1fa"
+ ],
+ "susCymb1-cresc-Short_v1.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Percussion/susCymb1-cresc-Short_v1.wav",
+  "02778411d215601a2de99ac1a7210cc9a5eb32e6"
+ ],
+ "tenorH_f_1.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/VSCO%201%20Percussion/drums/tenor/tenor_higher/tenorH_f_1.wav",
+  "d0e56b730e45d872b70b96df66e104004d556c8c"
+ ],
+ "tenorH_f_2.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/VSCO%201%20Percussion/drums/tenor/tenor_higher/tenorH_f_2.wav",
+  "d30bd177ce60f47fe7fe4d74078682a231d367f5"
+ ],
+ "tenorH_f_3.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/VSCO%201%20Percussion/drums/tenor/tenor_higher/tenorH_f_3.wav",
+  "9a803d3aa216bca2e72d437408f9f91b69fca0a5"
+ ],
+ "tenor_ff_1.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/VSCO%201%20Percussion/drums/tenor/tenor_lower/tenor_ff_1.wav",
+  "dd279e8e96ff300d5935f44a0c6104ea1e25b02f"
+ ],
+ "tenor_ff_2.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/VSCO%201%20Percussion/drums/tenor/tenor_lower/tenor_ff_2.wav",
+  "b1d77aba1810467901943682be404453876c3b30"
+ ],
+ "tenor_ff_3.wav": [
+  "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/VSCO%201%20Percussion/drums/tenor/tenor_lower/tenor_ff_3.wav",
+  "10480fab581e91ff9b059b64789025ea1f860923"
+ ]
+}

@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Signal towers of Vara</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <section id="bench">
+        <canvas id="model" aria-label="Rotatable relay station and signal crews"></canvas>
+        <header>
+          <small>VARA &nbsp; / &nbsp; THE SIGNAL WORKSHOP</small>
+          <h1 id="title"></h1>
+          <div id="crewSize"></div>
+          <div id="source" hidden>
+            <button id="sun" aria-label="Daylight at noon">Sunlight</button>
+            <button id="fire" aria-label="Firelight at midnight">Firelight</button>
+            <button id="inside">Inside a lamp</button>
+          </div>
+        </header>
+        <div id="tools">
+          <button id="trio">Three posts</button>
+          <button id="detail">Inspect drive</button>
+          <button id="home">Reset view</button>
+        </div>
+        <div id="alert" hidden></div>
+        <div id="labels"></div>
+        <div class="caption">
+          <span id="station"></span><button id="reverse" aria-pressed="false">Checker’s view</button
+          ><span>Drag to orbit · Scroll to zoom</span>
+        </div>
+      </section>
+      <aside>
+        <nav aria-label="Signal system">
+          <button>Village</button><button>Provincial</button><button>Royal</button>
+        </nav>
+        <section id="service">
+          <div class="metrics">
+            <div><small>On duty</small><strong id="watch"></strong></div>
+            <div><small>Max hop</small><strong id="spacing"></strong></div>
+            <div><small>Peak / h</small><strong id="capacity"></strong></div>
+          </div>
+          <div class="row">
+            <label for="filed">Filed</label
+            ><select id="filed"></select
+            ><button id="census">Aaren staffing ↗</button>
+          </div>
+          <p id="hours"></p>
+          <div id="incident" role="status" hidden><span></span><button id="resumeNormal">Clear</button></div>
+        </section>
+        <form>
+          <label for="msg">Dispatch</label>
+          <div class="row">
+            <input
+              id="msg"
+              maxlength="40"
+              value="WATER RISES"
+              required
+              pattern="[A-Za-z ]+"
+              autocomplete="off"
+            /><button id="send">Send ↗</button>
+          </div>
+          <div class="row">
+            <select id="distance" aria-label="Route length"></select>
+            <select id="rate" aria-label="Playback speed">
+              <option>1×</option>
+              <option>5×</option>
+              <option selected>15×</option>
+              <option>60×</option>
+              <option>120×</option>
+            </select>
+          </div>
+          <div id="versus" hidden>
+            <div class="comparison"><span>Royal</span><i></i><b id="royalTime"></b></div>
+            <div class="comparison"><span>Provincial</span><i></i><b id="provincialTime"></b></div>
+            <div id="faster"></div>
+          </div>
+        </form>
+        <article id="live">
+          <div class="row"><label id="readout"></label><span id="timer"></span></div>
+          <div id="code"></div>
+          <div id="bits" hidden></div>
+          <div id="phases"></div>
+          <div id="ledger"></div>
+          <p id="desks" hidden></p>
+          <div class="crew">
+            <span>Lookout</span><span>Scribe</span><span>Operator</span><span>Checker</span>
+          </div>
+          <p id="notes"></p>
+          <p id="support">Two keepers in copper tend the lamps. The captain and relief worker wear violet.</p>
+        </article>
+        <article id="inbox">
+          <div class="row"><label>Destination transcript</label><span id="dest"></span></div>
+          <output id="out"></output>
+          <div id="audit" hidden></div>
+          <p id="arrival"></p>
+        </article>
+        <article id="exercise">
+          <div class="row"><label>Copying error</label><button id="clean" hidden>Clear</button></div>
+          <div id="demoRow" class="row">
+            <select id="faultPost" aria-label="Post that sends an incorrect letter"></select>
+            <select id="faultLetter" aria-label="Letter to miscopy"></select>
+            <button id="demo">Try error</button>
+          </div>
+          <p id="explain"></p>
+          <div id="events" hidden></div>
+        </article>
+        <details>
+          <summary>Maker’s notes &amp; limits</summary>
+          <p id="book"></p>
+          <p id="schedule"></p>
+          <p>
+            The lookout watches the previous post for opening and closing signals throughout the dispatch. The
+            scribe writes each sign. The operator sets the next outgoing sign from checked entries, while the
+            checker reads the back of the next post against the local copy. On the rear, read columns from
+            right to left. Reverse the clockwise angles on Provincial arms. Upper and lower lights keep their
+            meanings on the Royal display. The code panel always gives the receiving side’s readings. Use
+            Checker’s view to see the back.
+          </p>
+          <p>
+            A correction interrupts at a sign boundary. The checker sends Correct, two digits counting from 01
+            including spaces, the replacement, then Seal. Each crew records and repeats the entire sequence.
+            Seal authorizes the change even if End has already passed.
+          </p>
+          <p>
+            These are illustrative timings for a fully staffed route with clear sight both ways and working
+            spyglasses. Crews can receive and transmit different signs at the same time. The exercise models
+            one valid but incorrect letter, with all subsequent signs read correctly. The route clock starts
+            when the line opens. Filing hours use one common clock and an assumed 06:00–18:00 daylight window.
+            Actual light varies by longitude and season. Capacity counts steady letters before orders, repairs
+            and breaks. Fog, terrain and poor alignment can stop a line. Hold traffic until a test sign reads
+            correctly in both directions. Use mounted optics with proper glare protection.
+          </p>
+        </details>
+      </aside>
+      <footer>
+        <div class="row">
+          <label id="route"></label>
+          <button id="follow">Follow first letter</button>
+        </div>
+        <canvas
+          id="line"
+          tabindex="0"
+          role="slider"
+          aria-label="Inspect a relay post"
+          aria-valuemin="1"
+        ></canvas>
+        <div class="row controls">
+          <button id="play">Play</button><button id="step" title="Next phase boundary">Step</button>
+          <input id="time" type="range" min="0" step=".01" value="0" aria-label="Transmission time" />
+          <span id="clock"></span>
+        </div>
+      </footer>
+    </main>
+    <dialog id="network" aria-labelledby="netTitle">
+      <div class="row"><small>Aaren / Royal post office</small><button data-close>Close</button></div>
+      <h2 id="netTitle">Stations &amp; watches</h2>
+      <p>2,788 km from Sarda to Vara · 6,181 km of other main roads</p>
+      <section id="planning">
+        <label
+          >Visibility
+          <select id="visibility">
+            <option value="5">5 km · Haze</option>
+            <option value="10">10 km</option>
+            <option value="20" selected>20 km · Clear</option>
+            <option value="40">40 km</option>
+          </select></label
+        >
+        <label
+          >Light per port
+          <select id="strength">
+            <option value="300">300 cd</option>
+            <option value="1000" selected>1,000 cd</option>
+            <option value="2000">2,000 cd</option>
+          </select></label
+        >
+        <label
+          >Local branches
+          <select id="branches">
+            <option>0</option>
+            <option>100</option>
+            <option selected>200</option>
+            <option>400</option>
+            <option>800</option>
+          </select></label
+        >
+        <label
+          >Village calls
+          <select id="sessions">
+            <option value="1">08:00 only</option>
+            <option value="2" selected>08:00 &amp; 15:00</option>
+          </select></label
+        >
+      </section>
+      <label id="terrainLabel"
+        >Longest clear sightline along the road
+        <select id="clearSpan">
+          <option value="30">Open ground</option>
+          <option value="8">8 km · Broken hills</option>
+          <option value="6">6 km · Ridge crossings</option>
+          <option value="4">4 km · Enclosed valleys</option>
+        </select>
+      </label>
+      <div class="metrics" aria-live="polite">
+        <div><small>Sites</small><strong id="sites"></strong></div>
+        <div><small>People</small><strong id="people"></strong></div>
+        <div><small>Hours / day</small><strong id="hoursTotal"></strong></div>
+      </div>
+      <table>
+        <thead>
+          <tr>
+            <th>Line</th>
+            <th>Hop</th>
+            <th>Posts</th>
+            <th>On duty</th>
+            <th>Roster</th>
+          </tr>
+        </thead>
+        <tbody id="counts"></tbody>
+      </table>
+      <p id="watchPlan"></p>
+      <p>
+        Royal and Provincial crews can share towers along the Royal Road. The Provincial line also serves the
+        other main roads, leaving the Royal channel free for urgent news. Each 12 km village branch begins at
+        a main tower. At junctions a crew handles one dispatch at a time. Relief covers one rest day weekly.
+        Guards and supply workers are extra.
+      </p>
+      <h3>How far can the lights carry?</h3>
+      <p id="limit"></p>
+      <p id="reach"></p>
+      <p>
+        These are spacing estimates for new lines. The dispatch simulator uses the clear-weather plan. Shorten
+        spans at bends, ridges and tree lines. Test every hop in both directions before using it. Thick fog
+        still interrupts service.
+      </p>
+      <details>
+        <summary>Range assumptions &amp; sources</summary>
+        <p>
+          At night the estimate uses
+          <a href="https://www.iala.int/product/r0202/" target="_blank" rel="noopener">IALA’s Allard law</a>
+          for one point of light. For distance d and visibility V in metres, illuminance in lux is I ×
+          0.05<sup>d/V</sup> ÷ d². Our target of 0.000001 lux is five times the dark detection threshold. This
+          margin is a design assumption. Each lamp must meet the specified intensity after the shutter and
+          shield.
+        </p>
+        <p>
+          Daylight planning requires at least 15% atmospheric transmission and 3 apparent arcminutes of
+          separation. Village, Provincial and Royal use 6×, 12× and 20× optics for features 0.31, 0.46 and
+          1.19 m apart. The
+          <a href="https://ies.org/definitions/kosochmieders-law/" target="_blank" rel="noopener"
+            >transmission model</a
+          >
+          assumes uniform air. Optical quality and contrast need field tests.
+        </p>
+        <p>
+          Counts round up each road separately. Shared towers assume compatible spacing. Where the spans are
+          uneven, the estimate shares only the five Royal Road towns. The terrain selector caps the length of
+          every hop in the estimate. The atlas has no census of local routes.
+        </p>
+      </details>
+    </dialog>
+    <dialog id="lamp" aria-labelledby="lampTitle">
+      <div class="row"><small>Royal / Night watch</small><button data-close>Close</button></div>
+      <h2 id="lampTitle">Between the shutters</h2>
+      <p>One of twelve chambers · Side section</p>
+      <svg
+        viewBox="0 0 540 252"
+        role="img"
+        aria-label="Two independent shielded oil flames between the forward and rear shutters. Reflectors behind each flame send light toward opposite neighbors."
+      >
+        <defs>
+          <linearGradient id="beam">
+            <stop stop-color="#ffbf52" stop-opacity=".04" />
+            <stop offset="1" stop-color="#ffb132" stop-opacity=".55" />
+          </linearGradient>
+          <radialGradient id="hot">
+            <stop stop-color="#ffea91" />
+            <stop offset="1" stop-color="#f07e21" stop-opacity="0" />
+          </radialGradient>
+          <g id="chamber">
+            <path
+              fill="#183039"
+              stroke="#996f3d"
+              stroke-width="4"
+              d="M116 191 V65 H175V29 H200 V65 H255V191Z"
+            />
+            <path d="M26 94 H200V157 H26Z" fill="url(#beam)" />
+            <path d="M192 76 Q279 125 192 174" fill="none" stroke="#dbcfb1" stroke-width="7" />
+            <path d="M162 187v-24h50v24z M183 164v-21h8v21" fill="#c39258" />
+            <circle cx="187" cy="127" r="52" fill="url(#hot)" />
+            <path fill="#ffb22f" d="M187 145Q163 141 186 100Q188 119 197 126Q205 145 187 145" />
+            <path fill="#fff3ba" d="M187 146Q175 143 188 121Q201 145 187 146" />
+            <path
+              d="M188 124L210 90H22m164 41 25 25H22 M169 125H22"
+              stroke="#ffd484"
+              fill="none"
+              stroke-width="1.7"
+            />
+            <path d="M34 118l-13 7 13 7" fill="none" stroke="#ffd484" stroke-width="2" />
+            <path d="M115 73V178" stroke="#0a1a1d" stroke-width="7" />
+            <path
+              d="M105 75h19m-19 20h19m-19 20h19m-19 20h19m-19 20h19m-19 20h19"
+              stroke="#d3a462"
+              stroke-width="5"
+            />
+          </g>
+        </defs>
+        <use href="#chamber" />
+        <use href="#chamber" transform="translate(540 0) scale(-1 1)" />
+        <path stroke="#b37c41" stroke-width="5" d="M270 60v135M92 195h356" />
+        <g fill="#e1c292" text-anchor="middle" font-size="15">
+          <text x="58" y="77">Checker</text>
+          <text x="482" y="77">Next post</text>
+          <text x="270" y="22">Flues</text>
+          <text x="116" y="220">Shutter</text>
+          <text x="270" y="220">Reflectors</text>
+          <text x="424" y="220">Shutter</text>
+          <text x="270" y="245" fill="#99b7b7">Linked to one drum</text>
+        </g>
+      </svg>
+      <p>
+        Two opposed lamps give each face its own beam. The flames stay steady. The same drum selects the
+        shutters by day and night. All 24 oil lamps stay lit on night duty behind the masks, with six lights
+        visible on each face during a sign.
+      </p>
+      <p>
+        Before dusk the keepers prepare the lamps, test a full sign from both sides and change sources between
+        signs. A failed light calls for a spare, a new test and a repeat of the interrupted sign. In daylight
+        the crew uses aimed solar mirrors. Oil cannot replace the Sun against a bright sky.
+      </p>
+      <div class="row">
+        <button id="outage">Try a failed lamp ↗</button><small>Spare change · 30 s assumed</small>
+      </div>
+      <p>
+        The
+        <a href="https://uslhs.org/node/1598" target="_blank" rel="noopener"
+          >oil lamps and shaped reflectors</a
+        >
+        require fine metalwork. This is a proposed mechanism with untested brightness, heat management and
+        changeover time.
+      </p>
+    </dialog>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

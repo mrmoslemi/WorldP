@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="760" viewBox="0 0 1000 760">
+<defs>
+<radialGradient id="sea" cx=".35" cy=".24" r=".8"><stop stop-color="#327779"/><stop offset="1" stop-color="#0b343e"/></radialGradient>
+<pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M0 0H10" stroke="#996932" opacity=".06"/></pattern>
+</defs>
+<rect width="1000" height="760" fill="#faf0d6"/><rect width="1000" height="760" fill="url(#grid)"/>
+<g fill="none" stroke="#936126"><rect x="17" y="17" width="966" height="726"/><rect x="23" y="23" width="954" height="714"/></g>
+<g font-family="Georgia,serif" fill="#173c40">
+<text x="60" y="85" font-size="46">The Mirror of Noon</text>
+<text x="62" y="119" font-size="17" letter-spacing="3">MERIDIAN SECTION   /   LOOKING WEST</text>
+<g stroke="#986127" fill="none"><path d="M100 640H620M140 640V410A220 220 0 0 1 580 410V640" stroke-width="10"/>
+<circle cx="360" cy="410" r="205" stroke-width="3"/>
+<path d="M360 205V615M155 410H565" stroke-dasharray="4 6"/>
+<g transform="rotate(-35 360 410)">
+<path d="M117 410H603" stroke-width="12"/>
+<circle cx="360" cy="410" r="166" fill="url(#sea)" stroke-width="5"/>
+<g stroke="#d8c895" opacity=".75"><ellipse cx="360" cy="410" rx="166" ry="78"/><ellipse cx="360" cy="410" rx="166" ry="135"/>
+<path d="M360 244V576M277 266V554M443 266V554M216 327V493M504 327V493M194 410H526"/>
+</g></g>
+<path d="M448 410A88 88 0 0 0 432 360H460" stroke="#fdd378"/>
+</g>
+<text x="449" y="394" fill="#ffdfa1" font-size="19">35°</text>
+<text x="545" y="256" font-size="21">N</text><text x="137" y="572" font-size="21">S</text>
+<circle cx="94" cy="170" r="23" fill="#eaa72e"/>
+<path d="M122 171L360 190V242" stroke="#e8a321" stroke-width="5" fill="none"/>
+<path d="M342 171L378 209" stroke="#143f49" stroke-width="8"/>
+<path d="M341 215H357M363 215H379" stroke="#754522" stroke-width="5"/>
+<circle cx="360" cy="245" r="7" fill="#fff9bb" stroke="#ffbb27" stroke-width="3"/>
+<g stroke="#986127" fill="none"><path d="M375 180H638M372 245L599 290H638M561 270L606 395H638M582 505H638"/></g>
+<g font-size="23">
+<text x="655" y="183">Swivelling mirror</text><text x="655" y="296">Sunlit point</text><text x="655" y="401">Polar axle</text><text x="655" y="511">Meridian frame</text>
+</g>
+<g font-size="17"><text x="655" y="211">Aim the reflected beam down</text><text x="655" y="234">through the brass aperture.</text>
+<text x="655" y="324">The place directly beneath</text><text x="655" y="347">the aperture is the answer.</text>
+<text x="655" y="429">Tilt for latitude. Spin the map</text><text x="655" y="452">to bring longitude to the top.</text>
+<text x="655" y="539">A plumb line sets the vertical.</text><text x="655" y="562">The axle ends slide on the arc.</text>
+</g>
+<text x="60" y="696" font-size="20" font-style="italic">Shown at 35° north  ·  Schematic light path  ·  Map and inner supports omitted for clarity</text>
+</g></svg>

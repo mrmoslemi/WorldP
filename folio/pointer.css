@@ -1,0 +1,18 @@
+@media (pointer: fine) and (forced-colors: none) {
+  body { cursor: url(arrow.svg) 2 2, auto }
+  a[href], button:enabled, summary, [role="button"], select:enabled,
+  input:is([type=checkbox],[type=radio]):enabled {
+    cursor: url(active.svg) 2 2, pointer;
+  }
+  input, textarea, [contenteditable=true] { cursor: auto }
+}
+#sound { display: grid; place-items: center; padding: 5px; color: var(--gold) }
+#sound[aria-pressed=false] { color: #aab5b6 }
+#sound[aria-pressed=true] .mute, #sound[aria-pressed=false] .waves { display: none }
+@media (max-width: 480px) {
+  .topbar .tools { gap: 4px }
+  .topbar > .wrap { gap: 6px }
+}
+@media (max-width: 365px) {
+  .topbar .brand img { display: none }
+}

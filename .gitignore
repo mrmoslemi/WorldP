@@ -1,0 +1,35 @@
+# Local caches and filesystem metadata
+.DS_Store
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+.venv/
+
+# Reference recordings used only for local listening comparisons
+/music/auditions/Depth/recordings/
+
+# Downloaded instrument libraries, local analysis caches and renderer logs
+/music/samples/
+/music/auditions/Depth/.cache/
+/music/auditions/**/stems/*.log
+
+# Preserve exact duplicate exports and their original macOS metadata locally
+/.local/downloads/
+
+# Full-resolution map exports and local audio outputs
+/artwork/maps/vara/*.png
+/music/masters/*.wav
+/music/releases/*.zip
+/music/studies/TitleStudy.zip
+/music/archive/**/*.wav
+/music/archive/**/*.flac
+/music/archive/**/*.zip
+/music/archive/previous/*/*.mp3
+/music/auditions/*.wav
+/music/auditions/*.flac
+/music/auditions/Guitar/Guitar-Hook.wav
+/music/auditions/Guitar/Guitar-Hook.flac
+/music/auditions/**/stems/*.npy
+/music/auditions/**/stems/*.wav
+/music/shirdal/field/*.ogg.raw

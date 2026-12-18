@@ -1,0 +1,9 @@
+20 to 100 at 60.15 mm, minimum sampled flank gap 0.1365 mm, 181 positions
+20 to 146 at 83.15 mm, minimum sampled flank gap 0.1363 mm, 181 positions
+18 to 180 at 99.15 mm, minimum sampled flank gap 0.1364 mm, 181 positions
+Gear reduction exactly 365 to 1, three external meshes reverse direction.
+4380 annual samples. Both guide spans, lower tie, spring travel and fork rise checked.
+X shift -4.84 to 4.22, Y shift -20.33 to 20.30 mm.
+Vara II point Sun. Days 1–365, latitudes 24..40 N step 1°, H -5..5° step 0.5°.
+Rays 130305 lost 0 median miss deg 0.2657 maximum 1.3969 transit maximum 0.4721
+Mirror envelope ±mm 13.72 30.37 stop to sphere mm 75.65 78.28

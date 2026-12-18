@@ -1,0 +1,26 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>The Whispering Flames • Listening room</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;width:min(92%,840px);background:radial-gradient(ellipse at 75% 0,#45291f,transparent 58%),#111719;color:#fff4dc;font:16px/1.5 system-ui;padding:5vh 0}h1,h2,strong{font:normal clamp(32px,6vw,57px)/1.07 Georgia;margin:12px 0}h2,strong{font-size:24px}small,b{font:bold 12px system-ui;letter-spacing:2px;color:#eda876}p{color:#d2cabe}button{background:#171f20;border:1px solid #554941;display:grid;grid-template-columns:36px 1fr auto;align-items:center;text-align:left;width:100%;padding:16px;border-radius:8px;color:inherit;margin:7px 0;gap:8px;cursor:pointer;font:inherit}button:hover,button.on{border-color:#f5ae78;background:#392a22}strong{display:block;margin:0 0 4px}span{font-size:14px;color:#dacfc2}i{font-style:normal;color:#eabb8f;font-size:13px}audio{width:100%;height:42px}section{position:sticky;top:0;background:#192628;padding:14px;border:1px solid #545857;border-radius:12px}section div{display:flex;justify-content:space-between;margin-bottom:10px;font-size:14px}input{accent-color:#e4a77a}h2{margin-top:24px}a{color:#ffc792}@media(max-width:500px){button{padding:10px;grid-template-columns:25px 1fr auto}strong{font-size:20px}span{font-size:13px}}
+</style>
+<small>THE WHISPERING FLAMES &nbsp; / &nbsp; MAIN TITLES</small><h1>The Oath · Lower violin</h1>
+<p>N and O use the violin samples one octave below L and M. The melody starts on G2, below the standard violin range. No added reverb. Switch while playing to compare.</p>
+<section><div><label id=now></label><label><input id=repeat type=checkbox> Loop</label></div><audio id=player controls preload=auto></audio></section>
+<h2>One octave lower · C minor</h2><div id=octaves></div><h2>Previous takes · C minor</h2><div id=dryTakes></div><h2>Earlier registers</h2><div id=lower></div><h2>Original register · G minor</h2><div id="takes"></div><details><summary>Earlier auditions and original plan</summary><h2>01 &nbsp; Three melodies</h2><div id=tunes></div>
+<h2>02 &nbsp; Two more settings of The Oath</h2><p>Switch between B, D and E during playback to hear the same moment with different instruments. Click the current track to restart.</p><div id=colors></div>
+<h2>My plan for an 80-second opening</h2>
+<p>0–12 s &nbsp; • &nbsp; One violin, then the piano answers. Keep the first two bars exposed.</p>
+<p>12–30 s &nbsp; • &nbsp; Cello takes the melody below the violin. Harp and short bow strokes start moving in opposite directions.</p>
+<p>30–46 s &nbsp; • &nbsp; Deep drums mark the long pulse. A climbing horn line carries us into the first crest.</p>
+<p>46–54 s &nbsp; • &nbsp; Leave the last piano note ringing under a lone cello.</p>
+<p>54–74 s &nbsp; • &nbsp; Full strings bring the opening back, with horns below and a wordless choir holding the high notes.</p>
+<p>74–80 s &nbsp; • &nbsp; Lose the drums. Violin and one high harp note remain over the title.</p>
+</details><script>
+const list=[['Ashes','A leap up, then a slow descent. D minor · 80 pulses/min','A-Ashes'],['The Oath','A quick rising call and a longer answer. G minor · 94 pulses/min','B-The-Oath'],['Northern Lights','A falling fourth, then a climb into the high strings. E minor · 88 pulses/min','C-Northern-Lights'],['Harp & cello','Low bowed melody, rolling harp and a high bell. No drums.','D-Harp-and-Cello'],['Horns & drums','French horns, string section, deep drums and wordless choir.','E-Horns-and-Drums'],['Solo violin','One bowed line with room to breathe.','F-Solo-Violin'],['Violin & harp','The same violin with a soft harp answer.','G-Violin-and-Harp'],['Violin · E minor','Three semitones lower','H-E-Minor'],['Violin · D minor','Five semitones lower','I-D-Minor'],['Violin & harp · E minor','H with harp','J-E-Minor-Harp'],['Violin & harp · D minor','I with harp','K-D-Minor-Harp'],['Solo violin','Low G opening · no added echo','L-C-Minor-Dry'],['Violin & harp','Short, quiet harp notes under the same violin','M-C-Minor-Harp'],['Solo violin · octave down','L lowered by 12 semitones','N-Octave-Down'],['Violin & harp · octave down','M with both parts lowered by 12 semitones','O-Octave-Down-Harp']]
+let idx=-1,buttons=[]
+function cue(i,play=true){
+let keep=i>=5?[5,6,7,8,9,10,11,12,13,14]:[1,3,4],t=keep.includes(idx)&&keep.includes(i)&&i!==idx&&!player.paused?player.currentTime:0
+idx=i;buttons.forEach((b,k)=>b.classList.toggle('on',i===k));player.src=list[i][2]+'.mp3';player.currentTime=t;now.textContent='ABCDEFGHIJKLMNO'[i]+'   /   '+list[i][0];if(play)player.play().catch(e=>{if(e.name!=='AbortError')now.textContent=e.message})
+}
+list.forEach(([n,d,f],i)=>{let b=document.createElement('button');b.innerHTML='<b>'+f[0]+'</b><div><strong>'+n+'</strong><span>'+d+'</span></div><i>'+[16,13,14,13,13,15,15,15,15,15,15,15,15,15,15][i]+' s ▶</i>';buttons.push(b);b.onclick=()=>cue(i);(i>=13?octaves:i>=11?dryTakes:i>=7?lower:i>=5?takes:i<3?tunes:colors).append(b)})
+document.getElementById('repeat').onchange=e=>player.loop=e.target.checked;cue(13,false)
+</script>

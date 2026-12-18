@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>The Sun Globe of Vara · The Whispering Flames</title>
+    <link rel="icon" href="../folio/emblem.svg" />
+    <link rel="stylesheet" href="../folio/folio.css" />
+    <link rel="stylesheet" href="workshop.css" />
+    <script>
+      if (top === self)
+        location.replace('../#instrument' + (location.hash ? '/' + location.hash.slice(1) : ''))
+    </script>
+  </head>
+  <body>
+    <main>
+      <section id="stage" aria-label="Instrument viewer">
+        <svg id="sky" viewBox="-500 -500 1000 1000" aria-hidden="true"></svg>
+        <header>
+          <div class="over">The Sun Globe · Vara</div>
+          <h1>Vara II</h1>
+        </header>
+        <canvas
+          id="model"
+          tabindex="0"
+          aria-label="3D Sun Globe. Drag or use arrow keys to turn, pinch or scroll to zoom."
+        ></canvas>
+        <p id="warning" role="status"></p>
+        <div id="viewTools">
+          <button
+            id="light"
+            title="Sun and reflected light"
+            aria-label="Sun and reflected light"
+            aria-pressed="true"
+            data-icon="Sun"
+          ></button>
+          <button
+            id="section"
+            title="Remove the hood to trace the light"
+            aria-label="Remove the hood to trace the light"
+            aria-pressed="true"
+            data-icon="Layers"
+          ></button>
+          <button
+            id="top"
+            title="Read the front of the globe"
+            aria-label="Read the front of the globe"
+            data-icon="LocateFixed"
+          ></button>
+          <button
+            id="expand"
+            title="Enlarge viewer"
+            aria-label="Enlarge viewer"
+            aria-pressed="false"
+            data-icon="Expand"
+          ></button>
+        </div>
+        <div id="bottom">
+          <div id="zooms">
+            <button id="minus" data-icon="Minus" aria-label="Zoom out" title="Zoom out"></button>
+            <button id="reset" data-icon="RotateCcw" aria-label="Reset camera" title="Reset camera"></button>
+            <button id="plus" data-icon="Plus" aria-label="Zoom in" title="Zoom in"></button>
+          </div>
+          <button id="caseToggle" title="Toggle the optional clock panels and compass surround">Remove case</button>
+          <span id="hint">Drag to turn · Scroll to zoom</span>
+        </div>
+      </section>
+      <aside>
+        <nav aria-label="Workshop">
+          <button data-tab="observe" data-icon="Compass">Observe</button>
+          <button data-tab="parts" data-icon="Layers">Parts</button>
+          <button data-tab="build" data-icon="Download">Build</button>
+          <button data-tab="book" data-icon="BookOpen">Maker’s book</button>
+        </nav>
+        <div id="pages">
+          <section id="observe">
+            <div class="heading">
+              <h2>The Vara dial</h2>
+              <button id="synchronise" title="Initial setting at Vara">Set noon</button>
+            </div>
+            <form id="commission" hidden>
+              <label
+                >Known day at Vara noon · 1–365<input
+                  id="firstDay"
+                  type="number"
+                  min="1"
+                  max="365"
+                  required
+                  value="1"
+              /></label>
+              <p>Day 1 is Nowruz (1 Farvardin), set to 21 March on this 365-day dial. Start both rings at the present instant. This replaces the stored epoch on this device.</p>
+              <button type="submit">Set day &amp; zero</button
+              ><button type="button" id="cancel">Cancel</button>
+            </form>
+            <div class="console">
+            <div class="instruments">
+              <div>
+                <svg
+                  id="clock"
+                  viewBox="-100 -100 200 200"
+                  role="img"
+                  aria-label="One solar turn from Vara noon"
+                ></svg>
+                <strong>Vara noon · 0°</strong><span id="running"></span>
+              </div>
+              <div>
+                <svg
+                  id="rose"
+                  viewBox="-100 -100 200 200"
+                  role="img"
+                  aria-label="Magnetic needle below a bubble level"
+                ></svg>
+                <strong>Compass &amp; level</strong><span id="status"></span>
+              </div>
+            </div>
+            <div id="adjust">
+              <button id="level">Centre bubble</button>
+              <button id="align">Align needle</button>
+            </div>
+            </div>
+            <div id="readout">
+              <div class="over" id="resultTitle"></div>
+              <button
+                id="crown"
+                data-icon="LocateFixed"
+                title="Inspect the fix"
+                aria-label="Inspect the fix"
+              ></button>
+              <div class="pair" id="coordinates"></div>
+              <p id="message"></p>
+            </div>
+            <button id="beam" data-icon="Sun">Show light on map</button>
+            <button id="transit" class="kitAction">Preview local noon</button>
+            <div class="console skyControls">
+            <div id="stationRow">
+              <label>Simulated sky above<select id="station"></select></label>
+              <button
+                id="move"
+                data-icon="Move"
+                title="Disturb the base"
+                aria-label="Disturb the base"
+              ></button>
+            </div>
+            <div class="pair" id="custom" hidden>
+              <label
+                >Latitude · ° N<input
+                  id="latitude"
+                  type="number"
+                  step="any"
+                  min="-89.99"
+                  max="89.99"
+                  value="32"
+                  required
+              /></label>
+              <label
+                >Longitude · ° E<input
+                  id="longitude"
+                  type="number"
+                  step="any"
+                  min="-180"
+                  max="180"
+                  value="54"
+                  required
+              /></label>
+            </div>
+            <div id="travel">
+              <button id="live">Live</button><button id="skip">+10 min</button
+              ><button id="hourSkip">+1 hour</button><button id="daySkip">+1 day</button><button id="play" title="One simulated hour per second">Fast forward</button>
+            </div>
+            <p id="preview"></p>
+            </div>
+            <details id="angles">
+              <summary>What the pinhole sees</summary>
+              <div id="values"></div>
+              <p>
+                Altitude is height above the horizon. Bearing is measured clockwise from true north. Local
+                hour angle is zero when the Sun crosses your meridian.
+              </p>
+              <p>
+                The annual wheel tilts a mirror and shifts a single hole. The ray is traced from that mirror
+                through the stop to the first intersection with the sphere. The illuminated dot and reticle
+                are enlarged here. Close the section to see the roof pin. At local noon its shadow follows the
+                gold line. Look only at the shaded map, never into the eye or mirror.
+              </p>
+              <button id="showEye">Inspect the hood</button> <button id="showRack">Inspect the mirror</button>
+            </details>
+            <details id="errors">
+              <summary>Test the sky &amp; clock</summary>
+              <div class="pair">
+                <label
+                  >Magnetic variation · °<input
+                    type="number"
+                    min="-90"
+                    max="90"
+                    value="0"
+                    step="any"
+                    id="variation"
+                    required
+                /></label>
+                <label
+                  >Clock fast · seconds<input
+                    type="number"
+                    id="bias"
+                    min="-3600"
+                    max="3600"
+                    value="0"
+                    step="any"
+                    required
+                /></label>
+              </div>
+              <p>
+                Variation separates magnetic and true north. Use a corrected compass index. This model assumes
+                an unchanging 365-day year, level ground and a point Sun.
+              </p>
+              <p id="offset"></p>
+              <button id="clean">Clear disturbances</button>
+            </details>
+            <p class="note">Vara II · Direct optical projection · Unbuilt prototype</p>
+          </section>
+          <section id="parts" hidden>
+            <h2>On the bench</h2>
+            <div class="toggle">
+              <button id="whole">Assembled</button><button id="apart">Exploded</button>
+            </div>
+            <label id="separation" hidden
+              >Separation<input type="range" min="0" max="100" value="75" id="split"
+            /></label>
+            <div id="pieces"></div>
+            <div id="detail"></div>
+          </section>
+          <section id="build" hidden>
+            <div class="over">Vara II · Workshop edition</div>
+            <h2>One clock, one globe</h2>
+            <p>
+              One wound clock turns the sphere and two annual cams. The cams move the mirror and the eye.
+              Sunlight falls directly on the globe. Use the layers button to open or close the shade.
+            </p>
+            <a class="getKit" href="./build/Vara-II.zip" download data-icon="Download"
+              >Download the build kit</a
+            >
+            <a
+              class="getKit guide"
+              href="./build/output/pdf/Vara-II.pdf"
+              target="_blank"
+              rel="noopener"
+              data-icon="BookOpen"
+              >Open the workshop drawings</a
+            >
+            <p class="kitNotice">
+              For a stationary platform at 24°–40° N, within about 20 minutes of local solar noon. A spot
+              outside that range is unreliable.
+            </p>
+            <button id="seeDrive" class="kitAction">Inspect both cams</button>
+            <button id="seeGlobe" class="kitAction">Inspect the globe</button>
+            <details open>
+              <summary>Before you build</summary>
+              <p>
+                The prototype needs a spring drive rated for the completed load and a movement-specific
+                mounting bracket. First test the ray on a stationary ball. The drawings have been checked
+                numerically. Field accuracy and clock torque remain unverified.
+              </p>
+              <a href="./build/print-list.csv" download>Print list</a> ·
+              <a href="./build/checks.txt" target="_blank">Bench checks</a>
+            </details>
+          </section>
+          <section id="book" hidden>
+            <div class="foliohead">
+              <button id="prev" aria-label="Previous leaf" data-icon="ChevronLeft"></button
+              ><select id="leaves" aria-label="Manuscript contents"></select
+              ><button id="next" aria-label="Next leaf" data-icon="ChevronRight"></button>
+            </div>
+            <button id="bookFocus" hidden></button>
+            <article id="text"></article>
+            <div id="turn"></div>
+            <div class="supplies">
+              <button id="kitLink" data-icon="Download">Workshop drawings &amp; parts</button>
+              <button id="print" data-icon="BookOpen">Print all twelve leaves</button>
+            </div>
+          </section>
+        </div>
+      </aside>
+    </main>
+    <section id="printPages"></section>
+    <script src="workshop.js" type="module"></script>
+  </body>
+</html>

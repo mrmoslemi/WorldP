@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>The World from Vara · Aren chart</title>
+    <link rel="icon" href="data:," />
+    <script>if(top===self)location.replace('./#chart' + (location.hash?'/'+location.hash.slice(1):''))</script>
+    <script type="importmap">
+      {
+        "imports": {
+          "./studio/atlas-data.js": "./studio/atlas-data.js?edition=first-age",
+          "./studio/cartography.js": "./studio/cartography.js?edition=first-age",
+          "./studio/display-field.js": "./studio/display-field.js?edition=first-age",
+          "./studio/explore.js": "./studio/explore.js?edition=first-age",
+          "./studio/glaciation.js": "./studio/glaciation.js?edition=first-age",
+          "./studio/lakes.js": "./studio/lakes.js?edition=first-age",
+          "./studio/chart-ink.js": "./studio/chart-ink.js?edition=first-age",
+          "./studio/chart-terrain.js": "./studio/chart-terrain.js?edition=first-age",
+          "./studio/manuscript.js": "./studio/manuscript.js?edition=first-age",
+          "./studio/projection.js": "./studio/projection.js?edition=first-age",
+          "./studio/lettering.js": "./studio/lettering.js?edition=first-age",
+          "./studio/paleo.js": "./studio/paleo.js?edition=first-age",
+          "./studio/planet-art.js": "./studio/planet-art.js?edition=first-age",
+          "./studio/realms.js": "./studio/realms.js?edition=first-age",
+          "./studio/relief.js": "./studio/relief.js?edition=first-age"
+        }
+      }
+    </script>
+    <link rel="stylesheet" href="studio/chart.css?edition=first-age" />
+  </head>
+  <body>
+    <header>
+      <a class="button" href="./#atlas" target="_top" aria-label="Return to globe"
+        ><svg viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="9.5" />
+          <ellipse cx="12" cy="12" rx="4" ry="9.5" />
+          <path d="M3 9h18M3 15h18" /></svg
+        ><span>Globe</span></a
+      >
+      <div class="title">
+        <small>Aren cartography</small>
+        <h1>The World from Vara</h1>
+      </div>
+      <div class="tools">
+        <button id="minus" aria-label="Zoom out" title="Zoom out">
+          <svg viewBox="0 0 24 24"><path d="M4 12h16" /></svg>
+        </button>
+        <button id="plus" aria-label="Zoom in" title="Zoom in">
+          <svg viewBox="0 0 24 24"><path d="M4 12h16M12 4v16" /></svg>
+        </button>
+        <button id="fit" title="Show the full map or read it up close">
+          <svg viewBox="0 0 24 24">
+            <path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6" />
+            <path d="M9 7h6v10H9z" /></svg
+          ><span>Full map</span>
+        </button>
+      </div>
+      <button id="rotate" aria-keyshortcuts="R" aria-label="Rotate 90° to north up" disabled>
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M3 4v6h6M3.3 10a9 9 0 1 1 1 7" /></svg
+        ><span>North up</span>
+      </button>
+      <button id="save" aria-label="Save high-resolution PNG" title="Save high-resolution PNG">
+        <svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5" /></svg><span>Save PNG</span>
+      </button>
+    </header>
+    <main>
+      <section
+        id="viewport"
+        tabindex="0"
+        aria-label="Aren world chart. Select a point to look closer. Drag to pan. Use plus and minus to zoom and R to rotate 90 degrees."
+      >
+        <canvas
+          id="chart"
+          role="img"
+          aria-label="A flat, nearly square map of the eleven realms. Sunset above, sunrise below, south to the left, north to the right. The Talai lie below to the left and Gori below to the right."
+        ></canvas>
+      </section>
+    </main>
+    <div id="loading" role="status">Opening the chart…</div>
+    <script type="module" src="studio/chart-page.js?edition=first-age"></script>
+  </body>
+</html>

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Piano · The Fire Remembers · The Whispering Flames</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 60% -30%,#492b21 1%,#211c1a 42%,#121617 80%);min-height:100vh;color:#f6ead3;font:16px/1.5 system-ui}main{max-width:920px;margin:auto;padding:6vh 5vw 48px}header,.row,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header,footer{border-block-end:1px solid #ffffff27;padding-bottom:18px}small,header{font:600 11px system-ui;letter-spacing:2.1px;text-transform:uppercase;color:#f3b582}a{color:#e6c6ab;text-underline-offset:5px}header a{color:#d7c8b7;text-transform:none;font-weight:400;letter-spacing:.3px;font-size:13px}h1{font:normal clamp(38px,6.6vw,74px)/1.07 Georgia;letter-spacing:-.03em;margin:15px 0 12px}p{color:#c6bbb1;max-width:620px;margin:0}section{margin:34px 0 28px}#scope{width:100%;height:125px;position:relative;margin:0 0 8px}canvas,input{position:absolute;width:100%;height:100%;left:0;top:0;margin:0}input{opacity:0;cursor:pointer}#scope:focus-within{outline:2px solid #eec29b;outline-offset:3px}button{background:none;color:inherit;border:0;cursor:pointer;font:inherit;transition:background .2s}button:focus-visible,a:focus-visible{outline:2px solid #ffbd7e}#toggle{width:52px;height:52px;border-radius:100%;background:#ffbf84;color:#251811;font-size:20px;display:grid;place-items:center}#now{font:23px Georgia;flex:1}time{font-variant-numeric:tabular-nums;font-size:14px;color:#c5b6a6}#jump{display:flex;flex-wrap:wrap;gap:9px;margin:15px 0 24px}#jump button{border:1px solid #ffffff30;font-size:14px;padding:8px 13px;border-radius:6px}#jump button:hover,#jump .on{background:#ffbd7e20;border-color:#ffc78d}#jump time{color:#efb47f;margin-right:8px;font-size:12px}footer{border-block-start:1px solid #ffffff27;border-block-end:none;padding-top:20px;margin-top:30px;font-size:14px;justify-content:flex-start;gap:22px}details{font-size:13px;color:#b7afa8}details p{margin:10px 0}summary{cursor:pointer}#err{color:#ffbfa2}@media(max-width:500px){main{padding-top:25px}header{font-size:10px}#scope{height:94px}section{margin:24px 0}#jump button{font-size:13px;padding:8px}footer{gap:15px}#now{font-size:20px}}
+</style></head>
+<body><main><header>The Whispering Flames <a href="../Depth/Listen.html">Guitar &amp; reference studies ↗</a></header>
+<section><small>Original main title &nbsp; / &nbsp; A minor · 90 bpm &nbsp; / &nbsp; 6∕8</small>
+<h1>The Fire Remembers <em style="font-size:.54em;color:#ffbf84;display:block;margin-top:8px">Refrain · Piano</em></h1>
+<p>Listen for the low A under the opening piano, then the violin entering over rolling piano chords.</p>
+<audio id="song" preload="auto" src="Refrain-Piano.mp3"></audio>
+<div id="scope"><canvas aria-hidden="true"></canvas><input id="seek" type="range" min="0" max="76.73" step="0.05" value="0" aria-label="Seek through the score"></div>
+<div class="row"><button id="toggle" aria-label="Play">▶</button><span id="now">Grand piano</span><time id="clock">0:00 / 1:16</time></div><div id="err"></div></section>
+<div style="margin:-6px 0 24px;font-size:14px"><button id="loopHook" aria-pressed="false" style="border:1px solid #d29865;padding:8px 13px;border-radius:6px;margin-right:15px">↻ Loop first 8 bars</button><a href="../Depth/Refrain-Depth.mp3">Guitar arrangement</a></div><small>Jump to a passage</small><div id="jump"></div>
+<footer><a href="Refrain-Piano.mp3" download>MP3 · 320 kbps</a><a href="Refrain-Piano.wav" download>WAV · 24 bit</a><a href="Refrain-Piano.mid" download>MIDI · 5 parts</a><a href="Refrain-Piano.mscz" download>MuseScore · piano &amp; strings</a></footer>
+<details><summary>Recording credits</summary><p>The recording features <a href="https://github.com/sfzinstruments/SalamanderGrandPiano">Salamander Grand Piano</a> by Alexander Holm (<a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>) and Muse Strings. The score and MIDI contain piano and string quartet. The mix adds percussion, low strings, brass and voices.</p><p><a href="https://github.com/peastman/sso">Sonatina Symphonic Orchestra</a> by Mattias Westlund and contributors, <a href="https://creativecommons.org/licenses/sampling+/1.0/">CC Sampling Plus 1.0</a>. Additional percussion from <a href="https://github.com/sgossner/VSCO-2-CE">VSCO 2 Community Edition</a> by Versilian Studios, CC0. Samples retuned, edited, layered and mixed for this cue.</p></details>
+</main><script src="time.js"></script><script>
+const $=s=>document.querySelector(s),a=$('#song'),play=$('#toggle'),slide=$('#seek'),c=$('canvas'),jumps=$('#jump')
+const fmt=t=>Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0')
+function start(){a.play().catch(e=>{if(e.name!=='AbortError')$('#err').textContent=e.message})}
+function draw(){
+ const t=a.currentTime,d=a.duration||76.73
+ slide.max=d;slide.value=t;slide.setAttribute('aria-valuetext',fmt(t))
+ $('#clock').textContent=fmt(t)+' / '+fmt(d)
+ play.textContent=a.paused?'▶':'Ⅱ';play.setAttribute('aria-label',a.paused?'Play':'Pause')
+ const i=Math.max(0,tape.parts.findLastIndex(p=>p[0]<=t))
+ $('#now').textContent=tape.parts[i][1]
+ Array.from(jumps.children).forEach((x,k)=>x.classList.toggle('on',i===k))
+ const g=c.getContext('2d'),w=c.width,h=c.height,r=w/tape.wave.length
+ g.clearRect(0,0,w,h)
+ tape.wave.forEach((v,k)=>{let H=Math.max(2,v*h/106);g.fillStyle=k*r<=w*t/d?'#ffc18a':'#a99480';g.fillRect(r*k,(h-H)/2,Math.max(1,r*.69),H)})
+ g.fillStyle='#ffcf99';g.fillRect(w*t/d,0,3,h)
+}
+let looping=false
+function loop(on){looping=on;$('#loopHook').setAttribute('aria-pressed',String(on));$('#loopHook').textContent=on?'↻ Stop looping':'↻ Loop first 8 bars'}
+$('#loopHook').onclick=()=>{loop(!looping);if(looping){a.currentTime=0;start()}}
+function checkLoop(){if(looping&&!a.paused&&a.currentTime>=10.82)a.currentTime=.153;requestAnimationFrame(checkLoop)}
+checkLoop()
+tape.parts.forEach(([t,n])=>{let b=document.createElement('button');b.innerHTML='<time>'+fmt(t)+'</time>'+n;b.onclick=()=>{loop(false);a.currentTime=t;start()};jumps.append(b)})
+play.onclick=()=>a.paused?start():a.pause()
+slide.oninput=()=>{loop(false);a.currentTime=+slide.value;draw()}
+for(const e of ['loadedmetadata','timeupdate','play','pause','seeked','ended'])a.addEventListener(e,draw)
+function size(){c.width=c.clientWidth*2;c.height=c.clientHeight*2;draw()}window.onresize=size;size()
+</script></body></html>

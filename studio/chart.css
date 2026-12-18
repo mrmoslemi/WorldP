@@ -1,0 +1,249 @@
+@font-face {
+  font-family: Book;
+  src: url(vendor/eb-garamond-latin-500-normal.woff2);
+}
+@font-face {
+  font-family: Book;
+  src: url(vendor/eb-garamond-latin-500-italic.woff2);
+  font-style: italic;
+}
+@font-face {
+  font-family: Inter;
+  src: url(vendor/inter-latin-wght-normal.woff2);
+}
+* {
+  box-sizing: border-box;
+}
+:root {
+  color-scheme: dark;
+  --edge: #b88a5070;
+  --gold: #e4bc7d;
+  --bar: 76px;
+}
+body {
+  background: #0b1520;
+  color: #ffecc8;
+  margin: 0;
+  font:
+    15px Inter,
+    sans-serif;
+  overflow: hidden;
+}
+header,
+.button,
+button,
+.tools {
+  display: flex;
+  align-items: center;
+}
+header {
+  height: var(--bar);
+  padding: 0 24px;
+  gap: 22px;
+  border-bottom: 1px solid var(--edge);
+  background: #101b25;
+  position: relative;
+  z-index: 5;
+  box-shadow: 0 3px 20px #0005;
+}
+.title small {
+  font: 600 10px Inter;
+  letter-spacing: 2.6px;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+h1 {
+  font:
+    29px/1 Book,
+    serif;
+  margin: 3px 0 0;
+}
+a,
+button {
+  user-select: none;
+  text-decoration: none;
+}
+button,
+.button,
+.tools {
+  background: #172634;
+  border: 1px solid var(--edge);
+  color: var(--gold);
+  justify-content: center;
+  gap: 8px;
+  padding: 0 14px;
+  min-height: 40px;
+  border-radius: 8px;
+  cursor: pointer;
+  font: 17px Book;
+}
+.tools {
+  margin-left: auto;
+  gap: 0;
+  padding: 0;
+  cursor: default;
+}
+.tools button {
+  min-width: 43px;
+  background: none;
+  border: 0;
+  border-radius: 6px;
+  padding: 0 12px;
+}
+.tools #fit {
+  border-left: 1px solid var(--edge);
+  border-radius: 0 7px 7px 0;
+}
+button:hover,
+.button:hover,
+.tools button:hover {
+  background: #294253;
+  color: #fff4db;
+}
+.north-up #rotate svg {
+  transform: scaleX(-1);
+}
+#save {
+  background: #ecc788;
+  color: #262315;
+}
+#save:hover {
+  background: #f9ddad;
+}
+button:disabled {
+  opacity: 0.44;
+  cursor: default;
+}
+svg {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.55;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  width: 19px;
+  height: 19px;
+}
+main {
+  height: calc(100dvh - var(--bar));
+}
+#viewport {
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+  background: radial-gradient(ellipse at center, #223946, #08141f);
+  touch-action: none;
+  cursor: grab;
+  user-select: none;
+  outline-offset: -3px;
+}
+#viewport:active {
+  cursor: grabbing;
+}
+.whole #viewport {
+  cursor: zoom-in;
+}
+#chart {
+  position: absolute;
+  top: 0;
+  left: 0;
+  box-shadow: 0 6px 45px #01050b99;
+  transform-origin: top left;
+}
+#loading {
+  position: fixed;
+  inset: var(--bar) 0 0;
+  display: grid;
+  place-items: center;
+  z-index: 4;
+  font: italic 24px Book;
+  text-align: center;
+  padding: 24px;
+  color: var(--gold);
+  background: #0c1a25;
+}
+@media (max-width: 850px) {
+  header {
+    gap: 10px;
+    padding: 0 12px;
+  }
+  h1 {
+    font-size: 23px;
+  }
+  .title small {
+    font-size: 9px;
+  }
+  #rotate span,
+  #save span,
+  .button span {
+    display: none;
+  }
+  .button,
+  #rotate,
+  #save {
+    padding: 0;
+    width: 41px;
+  }
+}
+@media (max-width: 630px) {
+  :root {
+    --bar: 62px;
+  }
+  h1 {
+    font-size: 17px;
+  }
+  .title small {
+    font-size: 8px;
+    letter-spacing: 1.2px;
+  }
+  header {
+    gap: 6px;
+    padding: 0 6px;
+  }
+  #fit span {
+    display: none;
+  }
+  .tools button {
+    padding: 0 7px;
+    min-width: 32px;
+  }
+  .button,
+  #rotate,
+  #save {
+    width: 34px;
+  }
+}
+@media (max-width: 385px) {
+  .title small {
+    display: none;
+  }
+  h1 {
+    max-width: 84px;
+    font-size: 17px;
+  }
+}
+@page north {
+  size: landscape;
+}
+@media print {
+  body.north-up {
+    page: north;
+  }
+  header {
+    display: none;
+  }
+  body,
+  main,
+  #viewport {
+    display: block;
+    width: 100%;
+    height: auto;
+    overflow: visible;
+  }
+  #chart {
+    position: static;
+    width: 100% !important;
+    height: auto !important;
+    transform: none !important;
+    box-shadow: none;
+  }
+}

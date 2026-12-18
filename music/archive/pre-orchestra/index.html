@@ -1,0 +1,29 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Whispering Flames · Soundtrack</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#111917;color:#f6ead1;font:17px Georgia,serif}main{max-width:1120px;margin:auto;padding:5vw 4vw;display:grid;grid-template-columns:45% 1fr;gap:6%}header{position:sticky;top:5vh;align-self:start}img{width:100%;height:34vh;object-fit:cover;border-radius:4px}small,nav,button,span{font:12px system-ui;letter-spacing:1px;color:#d4be91}small{text-transform:uppercase;letter-spacing:3px}h1{font-size:clamp(28px,3vw,46px);font-weight:400;margin:12px 0 25px}h2{font-weight:400;margin:10px 0}audio{width:100%;height:42px;margin:12px 0}button{background:none;border:1px solid #625840;padding:10px 13px;border-radius:4px;cursor:pointer}button:hover,button[aria-pressed=true]{background:#e5c992;color:#15201e}nav{display:flex;gap:7px;margin-bottom:16px;flex-wrap:wrap}section button{width:100%;display:grid;grid-template-columns:36px 1fr auto;text-align:left;align-items:center;border:0;border-bottom:1px solid #35403a;padding:13px 10px;font:18px Georgia;letter-spacing:0;color:inherit}section button:hover,section button[aria-current=true]{background:#273932;color:#ffe2a8}b{display:block;font:11px system-ui;text-transform:uppercase;letter-spacing:2px;color:#bcaa89;margin-bottom:5px}p{margin:16px 0 0}@media(max-width:740px){main{display:block}header{z-index:2;background:#111917;top:0;padding:12px 0}img{height:15vh}h1{font-size:24px;margin:6px 0}h2{font-size:21px}p{margin-top:5px}nav{margin-top:12px}}
+</style>
+<main><header><small>Original soundtrack</small><h1>The Whispering Flames</h1><img id="art" alt=""><p><small id="realm"></small></p><h2 id="song"></h2><audio controls preload="metadata"></audio><nav><button id="prev">Previous</button><button id="next">Next</button><button id="repeat" aria-pressed="false">Repeat one</button></nav></header><div><nav id="tabs"></nav><section></section></div></main>
+<script>
+const tracks=[["Trinara", "The First Fire", 96], ["Aaren", "Voices Beyond the Gate", 80], ["Turan", "The River Opens", 58], ["Kemet", "The Living Heir", 96], ["Aksara", "The Missing Witness", 66], ["Alba", "An Oath for Hera", 80], ["Suyin", "Bells to Mend the Sky", 77], ["Tala", "Between Earth and Sky", 69], ["Itza", "The False Sunrise", 69], ["Intara", "Killa\u2019s First Sky", 83], ["Edo", "A Basket of Water", 53], ["Gora", "Twenty-One Dawns", 87], ["War", "The Eleven Banners", 102], ["Grief", "A Place Left Empty", 133], ["Celebration", "Feast of Lanterns", 46], ["Intrigue", "Behind the Seal", 91], ["Coronation", "The First Crown", 85], ["Peace", "Embers at Home", 87]], $=s=>document.querySelector(s), audio=$('audio'), all=tracks.map((_,i)=>i);
+let queue=all,current=0;
+function draw(){
+ $('section').replaceChildren();
+ for(const i of queue){
+ const [name,title,d]=tracks[i],el=document.createElement('button');
+ el.innerHTML='<span>'+String(i+1).padStart(2,'0')+'</span><div><b>'+name+'</b>'+title+'</div><span>'+Math.floor(d/60)+':'+String(d%60).padStart(2,'0')+'</span>';
+ el.setAttribute('aria-current',i===current);el.onclick=()=>load(i,true);$('section').append(el);
+ }}
+function load(i,start){
+ current=i;const [name,title]=tracks[i];audio.src=name+'.mp3';
+ $('#realm').textContent=name;$('#song').textContent=title;
+ $('#art').src='../../covers/'+(i<12?name:'Trinara')+'.jpg';draw();if(start)audio.play()
+}
+for(const [label,ids] of [['Master',all],['Realms',all.slice(1,12)],['Events',all.slice(12)]]){
+ const el=document.createElement('button');el.textContent=label+' · '+ids.length;$('#tabs').append(el);
+ el.onclick=()=>{queue=ids;for(const x of $('#tabs').children)x.setAttribute('aria-pressed',el===x);if(!queue.includes(current))load(queue[0],!audio.paused);else draw()}
+}
+$('#tabs button').click();load(0,false);
+function step(n){load(queue[(queue.indexOf(current)+n+queue.length)%queue.length],true)}
+$('#prev').onclick=()=>step(-1);audio.onended=$('#next').onclick=()=>step(1);
+$('#repeat').onclick=e=>{audio.loop=!audio.loop;e.target.setAttribute('aria-pressed',audio.loop)}
+</script></html>

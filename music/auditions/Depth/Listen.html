@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Behind the theme · The Whispering Flames</title>
+<style>
+*{box-sizing:border-box}html{background:#121516;color:#f8eddc;min-height:100%}body{margin:0;font:16px/1.53 -apple-system,BlinkMacSystemFont,Arial,sans-serif;background:radial-gradient(ellipse at 68% -180px,#503124 0,transparent 58%),linear-gradient(180deg,#1d1b19,#101517);min-height:100vh;--amber:#fac18f;--sub:#c0b9af;--line:#f6cb9c30;--teal:#9cd8c8}main{max-width:970px;padding:32px clamp(15px,4vw,36px) 65px;margin:auto}header,.row,.modes,nav,.transport,footer,.index{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header, .row, .transport{justify-content:space-between}small,header,.label{font:600 11px/1.5 -apple-system,BlinkMacSystemFont,Arial,sans-serif;color:var(--amber);letter-spacing:1.75px;text-transform:uppercase}a{color:var(--amber);text-decoration-thickness:1px;text-underline-offset:4px}header a{color:var(--sub);font-weight:400;text-transform:none;letter-spacing:0;font-size:13px}h1,h2{font:normal clamp(38px,6.6vw,67px)/1.07 Georgia;letter-spacing:-.03em;margin:28px 0 7px}h2{font-size:30px;margin:12px 0}p{color:var(--sub);margin:8px 0 14px;max-width:760px}button{background:none;color:inherit;cursor:pointer;font:inherit;border:0;border-radius:6px;padding:8px 13px}button:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid #fff4bd;outline-offset:3px}nav{gap:20px;margin-top:24px;border-bottom:1px solid var(--line);border-top:1px solid var(--line)}nav button{padding:16px 3px;border-radius:0;font-size:15px;color:var(--sub);border-bottom:2px solid transparent}nav button[aria-pressed=true]{color:var(--amber);border-color:var(--amber)}.player{padding:18px 0 4px}.modes{gap:5px}.modes button,#loop{font-size:14px;color:#dfd3c3;border:1px solid var(--line)}.modes button[aria-pressed=true],#loop[aria-pressed=true]{background:#e8bc8d22;border-color:var(--amber);color:#ffd4ab}button:hover{background:#ffffff0b}#play{background:var(--amber);color:#251812;width:45px;height:45px;font-size:18px;display:grid;place-items:center;border-radius:50%}#wave{position:relative;height:108px;margin:14px 0 3px}canvas,input{position:absolute;inset:0;width:100%;height:100%;margin:0}input{opacity:0;cursor:pointer}#wave:focus-within{outline:1px solid var(--amber)}time,.num{font-variant-numeric:tabular-nums}#clock,#info{font-size:13px;color:var(--sub)}#clock{margin-right:auto}.index{gap:8px;margin:12px 0 9px}.index button{font-size:13px;color:#ede4db;border:1px solid var(--line);padding:6px 10px}.index time{color:var(--amber);margin-right:7px}.notes{display:grid;grid-template-columns:1.45fr 1fr;gap:34px;border-top:1px solid var(--line);padding-top:20px;margin-top:15px}.notes p{font-size:15px;margin-top:6px}.meter{font-size:13px;margin:9px 0 12px}.bar{height:6px;border-radius:8px;background:#ffffff16;overflow:hidden;margin-top:5px}.bar span{display:block;height:100%;background:var(--teal);border-radius:8px}.meter+.meter .bar span{background:var(--amber)}footer{font-size:14px;gap:18px;padding:13px 0 22px}details{border-top:1px solid var(--line);font-size:14px;padding:15px 0}summary{cursor:pointer;color:#f7d6b3}details p{max-width:850px}#err{color:var(--amber)}.overflow{overflow:auto}table{width:100%;font-size:13px;border-collapse:collapse;white-space:nowrap;margin:14px 0;font-variant-numeric:tabular-nums}td,th{text-align:right;padding:8px 9px;border-bottom:1px solid var(--line)}th{font-weight:500;color:var(--sub)}td:first-child,th:first-child{text-align:left;padding-left:0}tr:last-child td{color:var(--teal)}.source{font-size:13px;color:var(--sub)}
+@media(max-width:700px){main{padding-top:21px}nav{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}nav button{font-size:14px;padding:10px 0;text-align:left}.notes{grid-template-columns:1fr;gap:10px}.transport{gap:8px}#info{order:4;flex-basis:100%}.modes button{font-size:13px;flex:1;padding:9px 5px}#wave{height:78px}header{font-size:10px}.index{gap:5px}footer{gap:12px}p{font-size:15px}}
+</style></head>
+<body><main><header>The Whispering Flames <a href="../Listen.html">Earlier guitar mix ↗</a></header>
+<nav id="titles" aria-label="Choose music"></nav>
+<h1 id="heading"></h1><small id="meta"></small><p id="desc"></p>
+<div class="player">
+<div id="modes" class="modes" aria-label="Version"></div>
+<div id="wave"><canvas aria-hidden="true"></canvas><input id="seek" type="range" min="0" max="77" step=".01" value="0" aria-label="Seek through passage"></div>
+<div class="transport"><button id="play" aria-label="Play">▶</button><time id="clock"></time><span id="info"></span><button id="loop" aria-pressed="false">↻ Loop passage</button></div>
+<p id="err" role="status"></p><div id="jump" class="index"></div></div>
+<div class="notes"><div><div class="label">What to listen for</div><p id="listen"></p><a id="src" class="source" href="#method"></a></div>
+<div><div class="label">Bass energy · 20–90 Hz</div><div id="bars"></div><div class="source">Share of total energy in this passage. Switch at any point to compare the same moment.</div></div></div>
+<footer id="files"></footer>
+<details open><summary>How the sounds were rebuilt</summary><p id="patch"></p></details>
+<details><summary>All six recordings, measured in full</summary>
+<div class="overflow"><table><thead><tr><th>Track</th><th>20–90 Hz</th><th>160–640 Hz</th><th>Side / mid</th><th>LUFS</th><th>Range</th></tr></thead><tbody id="table"></tbody></table></div>
+<p>The guitar mix concentrated 87% of its opening energy between 160 and 640 Hz. The new arrangement keeps that guitar line, adds a sustained low register, and lets the string answers move out to the sides. The overall playback level is unchanged.</p>
+<p>The three references use different openings. In the first ten seconds, the 20–90 Hz share is 61.45% for Game of Thrones, 0.05% for The Last of Us and 8.2% for Goodbye. The latter begins with very quiet texture. Its resonant knocks arrive at 0:12.</p>
+<p><a href="Bands.csv">Download the second-by-second measurements</a></p></details>
+<details id="method"><summary>Listening notes, measurements and credits</summary>
+<p>The reference buttons play local files in the recordings folder. Git excludes the three original MP3s. The track tagged Black Sails matched twelve passages of <a href="https://songexploder.net/apparat">Apparat’s Goodbye</a> in the podcast, all at the same time offset. The Last of Us is the 2013 game track. No reference audio was used in the new performances.</p>
+<p>The studies reconstruct selected passages from the recorded pitches and rhythms, with approximated notes, timings and timbres. The backing versions remove the lead from each new arrangement. The third button in Refrain removes the guitar in front, leaving the string quartet and supporting layers. MIDI files give editable notes for the studies and the new supporting parts. They exclude effects and recorded timbres.</p>
+<p>The sources linked under each passage establish instrument choices. All other production settings here describe these experiments. A stereo master cannot reveal the original microphone positions, isolated tracks or exact plugin settings.</p>
+<p>Playback targets −18 LUFS for the selected passage on browsers that support volume adjustment. The waveforms are individually scaled to show dynamics. The bars use mean stereo spectral energy at 20–10,000 Hz, measured with 400 ms Hann windows every 100 ms. Side / mid is the ratio in dB of difference-channel power to sum-channel power. Values nearer zero indicate more difference between left and right. LUFS and loudness range use EBU R128. A larger bass fraction does not by itself mean more emotional depth.</p>
+<p>Music by Ramin Djawadi, Gustavo Santaolalla and Apparat with Soap&amp;Skin. Instrumental studies for private comparison. Refrain is the original Whispering Flames theme. Its new layers were written separately.</p>
+<p>Sounds include Muse Strings, <a href="https://github.com/facebookincubator/Meta-open-sound/tree/main/systems/instruments/meta-nylon-guitar">Meta Nylon Guitar</a> (CC0), <a href="https://github.com/peastman/sso">Sonatina Symphonic Orchestra</a> by Mattias Westlund and contributors (<a href="https://creativecommons.org/licenses/sampling+/1.0/">CC Sampling Plus 1.0</a>), <a href="https://github.com/sfzinstruments/SalamanderGrandPiano">Salamander Grand Piano</a> by Alexander Holm (<a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>), and <a href="https://github.com/sgossner/VSCO-2-CE">VSCO 2 CE</a> by Versilian Studios (CC0). Samples were tuned, edited, layered and mixed.</p></details>
+</main><script src="analysis.js"></script><script>
+const notes=[
+['Our theme','The Fire Remembers','Refrain · A minor · 6/8 · 90 bpm','The same fingerpicked guitar over a deeper arrangement. Switch between the two mixes as the first strings arrive. Both files measure −16.7 LUFS.',
+'The first two bars leave the guitar exposed. A low A arrives at three seconds, followed by a hollow pulse. At 0:32 the texture contracts so the bigger return at 0:43 has somewhere to go.',
+'The first low A rings across a chord change. A soft piano doubles selected bass notes an octave above. The new bowed bass is filtered above 640 Hz, with brief, irregular wooden taps and a second plucked voice answering from the sides. The guitar gets a quiet 0.87-second room response. The backing uses a darker 1.35-second room.',
+[[0,'Opening'],[2.72,'Low A'],[5.37,'Wood pulse'],[10.78,'Drums'],[21.44,'Violin'],[32.13,'Quiet return'],[42.82,'Orchestra'],[64.1,'Climax']],'#method','Recording notes and credits'],
+['Game of Thrones','Game of Thrones','Ramin Djawadi · 0:00–0:26 · 170 quarter notes/min','Listen to how slowly the melody travels above the fast little turns in the strings.',
+'The opening figure briefly changes from minor to major and back. The short strokes cycle about once a second. Around 0:09 the cello begins a much longer line over that pattern. Later in the recording, a violin doubles it an octave up, then the orchestra and choir expand the sound.',
+'The study places a double bass on C2 (65 Hz), with a lower drum resonance near 33 Hz. Two string registers play the turning figure, panned apart. The lead is a solo Muse Strings cello rendered in MuseScore. The supporting parts have a 1.7-second room tail, with a low lift concentrated under 90 Hz. The backing button removes the solo cello.',
+[[0,'Opening'],[4.33,'Mode change'],[8.47,'Cello'],[12.72,'Lower answer'],[17,'Next phrase']],'https://songexploder.net/transcripts/game-of-thrones-transcript.pdf','Ramin Djawadi on Song Exploder ↗'],
+['The Last of Us','The Last of Us','Gustavo Santaolalla · game soundtrack · 0:24–0:52 · ≈103 bpm','A quiet repeated B sits under the higher plucked line. Wait for the much deeper sound about fourteen seconds into the clip.',
+'The opening ten seconds of the complete recording have very little deep bass. Here, listen for a repeated B near 248 Hz, then for a much lower B near 62 Hz around 0:38 in the file. The spacing between them makes the second entrance feel large.',
+'Santaolalla wrote the theme on a ronroco. This approximation pairs two nylon guitar samples 8–15 ms apart with a small pitch difference, over a soft low E. At 0:38 a bass tone, lower strings and percussion widen the texture. The backing keeps the repeated pluck, removing the higher fretted line.',
+[[0,'Paired plucks'],[4.69,'Repeat'],[9.29,'Descent'],[13.83,'Low B'],[18.6,'Wider chords']],'https://www.yourclassical.org/story/2013/07/03/gustavo-santaolalla-the-last-of-us-on-top-score','Gustavo Santaolalla on Top Score ↗'],
+['Dark · Goodbye','Goodbye','Apparat feat. Soap&Skin · Dark · 1:12–1:40 · ≈87 bpm','The beat has a pitch and a texture of its own. Switch to the backing to follow it underneath the chords.',
+'Apparat struck the side of his piano. The strings vibrated in response. The recording also uses guitar harmonics, muffled piano, Mellotron and layered vocals. Around 1:18 the bass descends through C♯, B and A while upper notes linger.',
+'The knock combines a short wooden sample with decaying resonances around 55, 84, 97, 135, 146 and 153 Hz. The pulse recurs every 0.69 seconds. Filtered piano, plucked harmonics and soft bowed strings approximate the other layers. A wordless choir and viola sketch the vocal contour. The backing removes both.',
+[[0,'Resonance'],[5.56,'C♯ bass'],[8.32,'B'],[11.08,'A'],[16.63,'Return']],'https://songexploder.net/transcripts/apparat-transcript.pdf','Apparat and Soap&Skin on Song Exploder ↗']
+]
+const $=id=>document.getElementById(id),fmt=t=>Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0')
+let idx=0,mode=1,tracks=[],loop=false,when=0,run=false,gen=0
+function button(parent,name,fn){const b=document.createElement('button');b.textContent=name;b.onclick=fn;$(parent).append(b);return b}
+function mark(id,k){Array.from($(id).children).forEach((b,j)=>b.setAttribute('aria-pressed',j===k))}
+function pos(){if(run&&tracks[mode].readyState>=1)when=Math.max(0,tracks[mode].currentTime-data[idx].clips[mode].offset);return when}
+function err(){run=false;$('err').textContent='This file could not be played. For reference playback, keep the original MP3s in the recordings folder beside Listen.html. The rebuilt versions play from this folder.';paint()}
+function seek(t,play){
+ const id=++gen, a=tracks[mode],src=data[idx].clips[mode]
+ tracks.forEach(v=>v.pause());$('err').textContent='';when=Math.max(0,Math.min(t,data[idx].length));run=false
+ function ready(){if(gen!==id)return;a.currentTime=when+src.offset;if(play){run=true;a.play().catch(e=>{if(id===gen&&e.name!=='AbortError')err()})}paint()}
+ if(a.error){err();return}
+ if(a.readyState>=1)ready()
+ else {a.addEventListener('loadedmetadata',ready,{once:true});a.addEventListener('error',()=>{if(id===gen)err()},{once:true});a.load()}
+ paint()
+}
+function switchTo(k){let t=pos(),on=run;mode=k;mark('modes',mode);seek(t,on)}
+function load(k){
+ gen++;tracks.forEach(a=>a.pause());idx=k;mode=1;when=0;run=false
+ const [short,title,meta,desc,listen,patch,stamps,url,ref]=notes[idx],item=data[idx];mark('titles',k)
+ for(const [id,value] of Object.entries({heading:title,meta,desc,listen,patch,src:ref}))$(id).textContent=value
+ $('src').href=url;$('src').target=idx?'_blank':'_self';$('err').textContent=''
+ for(let id of ['modes','jump','bars','files'])$(id).replaceChildren()
+ const names=idx?['Recording','Reconstruction','Backing only']:['Earlier mix','Depth mix','Behind the guitar']
+ tracks=item.clips.map((src,i)=>{
+  const a=new Audio();a.preload='auto';a.src=src.url;a.volume=Math.min(1,10**((-18-src.lufs)/20))
+  a.onended=()=>{if(run&&a===tracks[mode])seek(0,loop)}
+  button('modes',names[i],()=>switchTo(i))
+  if(i<2)$('bars').insertAdjacentHTML('beforeend','<div class="meter"><div class="row"><span>'+names[i]+'</span><b class="num">'+src.bands[0].toFixed(1)+'%</b></div><div class="bar"><span style="width:'+src.bands[0]+'%"></span></div></div>')
+  return a
+ });mark('modes',mode)
+ for(const [s,n] of stamps){let b=button('jump','',()=>seek(s,true));b.innerHTML='<time>'+fmt(Math.round(s+item.offset))+'</time>'+n}
+ const files=idx?[[item.stem+'.mp3','Reconstruction'],[item.stem+'-Bed.mp3','Backing MP3'],[item.stem+'.mid','Editable MIDI']]:[['Before-After.mp3','44s before & after'],['Refrain-Depth.mp3','Full MP3'],['Refrain-Depth.wav','24-bit WAV'],['Refrain-Added-Layers.mid','Added layers · MIDI'],['../Guitar/Guitar.mscz','Original quintet · MuseScore']]
+ for(const [path,name] of files){let a=document.createElement('a');a.textContent=name;a.href=path;a.download='';$('files').append(a)}
+ $('seek').max=item.length;paint()
+}
+function paint(){
+ const d=data[idx],t=when,src=d.clips[mode],cv=$('wave').firstChild,g=cv.getContext('2d'),w=cv.width,h=cv.height
+ $('seek').value=t;$('seek').setAttribute('aria-valuetext',fmt(t+d.offset))
+ $('clock').textContent=fmt(t+d.offset)+' / '+fmt(Math.round(d.length+d.offset))
+ $('info').textContent=(idx?'Source time  ·  ':'')+'Matched to −18 LUFS'
+ $('play').textContent=run?'Ⅱ':'▶';$('play').setAttribute('aria-label',run?'Pause':'Play')
+ g.clearRect(0,0,w,h);let step=w/src.wave.length
+ src.wave.forEach((v,i)=>{g.fillStyle=i*step<=w*t/d.length?(mode===0?'#9cd8c8':'#fac18f'):'#928376';let height=Math.max(2,v*h/101);g.fillRect(i*step,(h-height)/2,step*.7,height)})
+ g.fillStyle='#ffedcd';g.fillRect(w*t/d.length,0,3,h)
+}
+function tick(){if(run){if(pos()>=data[idx].length-.016)seek(0,loop);else paint()}requestAnimationFrame(tick)}
+$('play').onclick=()=>seek(pos(),!run)
+$('seek').oninput=e=>seek(+e.target.value,run)
+$('loop').onclick=()=>{$('loop').setAttribute('aria-pressed',loop=!loop)}
+for(const key of ['got','last','sails','violin','ours','new']){
+ const r=comparison[key],v=[r.title,r.whole[0].toFixed(1)+'%',r.whole[1]+'%',r.whole[2]+' dB',r.r128[0],r.r128[1]+' LU']
+ $('table').insertAdjacentHTML('beforeend','<tr><td>'+v.join('</td><td>')+'</td></tr>')
+}
+notes.forEach((s,i)=>button('titles',s[0],()=>load(i)))
+function size(){const c=$('wave').firstChild;c.width=2*c.clientWidth;c.height=2*c.clientHeight;paint()}
+load(0);window.onresize=size;size();tick()
+</script></body></html>

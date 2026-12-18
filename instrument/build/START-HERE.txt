@@ -1,0 +1,41 @@
+VARA II    /    SUN GLOBE    /    UNBUILT PROTOTYPE
+
+Open output/pdf/Vara-II.pdf. Begin with the centre-ray trial on page 2.
+Print pages 17 to 22 at actual size for the permanent map and scales.
+The case has one clock, a 365-day train, two cams, a mirror, one moving
+stop and a globe. Once set at Vara noon, wind it, level the case and
+align the corrected compass. Read the illuminated map at the crossing
+of the roof shadow. Keep the mirror covered at all other times.
+Never look through the hole or into the reflection.
+
+Scope is 24 to 40 degrees north near local solar noon on stationary land.
+The ideal ray survey is in checks.txt. Neither accuracy nor safe passage
+is guaranteed. Do not rely on the prototype for navigation.
+The wound movement, carrier and riser must be sourced, sized and
+qualified on the bench. Springs and sliding fits require adjustment.
+Small fasteners, finishes and winding hardware are workshop choices.
+
+The STL files are in millimetres. See print-list.csv for quantities.
+The DXF cuts are nominal finished contours. Use your own tool compensation.
+The world skin is mirrored east to west for the single reflection.
+
+Movement sourcing lead only
+Palmer Wahl lists a dual-speed spring chart drive on page 8. Ask about
+the 24-hour rotation. Confirm direction, available torque, fit, dial-up
+performance and access to the winding key before purchase. The catalogue
+does not establish these for this application.
+https://www.palmerwahl.com/wp-content/uploads/2024/06/RECORDER_CATALOG-1.pdf#page=8
+
+Optional regeneration from this directory using Python 3.11 or newer
+    python -m pip install -r source/requirements.txt
+    python -B source/check.py
+    python -B source/paint.py
+    python -B source/guide.py
+    python -B source/assemble.py
+In the web project, after check.py and before packaging, run
+    node ../../tests/vara-survey.mjs >> checks.txt
+The optical survey uses the web model. It is not needed to build the device.
+Natural Earth public-domain land data in source/land.geojson
+https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/
+Solar approximation from NOAA
+https://gml.noaa.gov/grad/solcalc/solareqns.PDF

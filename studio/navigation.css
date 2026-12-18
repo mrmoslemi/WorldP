@@ -1,0 +1,1014 @@
+/* Map navigation lives over the free part of the canvas, beside the guide. */
+:root {
+  --center: calc(50vw - 122px);
+  --dock: 42px;
+}
+.regional {
+  --center: calc(50vw - 157px);
+  --dock: 38px;
+}
+#controls,
+#compass,
+#camera {
+  pointer-events: auto;
+  background: #0b191fee;
+  border: 1px solid #dbbd815e;
+  box-shadow:
+    0 6px 25px #0004,
+    inset 0 0 0 3px #f4d29608;
+  backdrop-filter: blur(15px);
+}
+#controls {
+  left: var(--center);
+  bottom: var(--dock);
+  transform: translateX(-50%);
+  padding: 6px;
+  gap: 3px;
+  border-radius: 16px;
+  z-index: 4;
+}
+#controls button {
+  height: 40px;
+  padding: 0 10px;
+  gap: 7px;
+  min-width: 40px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+}
+#controls > button:hover,
+#camera button:hover,
+#compass button:hover {
+  color: #ffe0a3;
+  background-color: #eed6a614;
+}
+#controls button:disabled {
+  cursor: default;
+  opacity: 0.34;
+}
+#controls svg {
+  color: #eac58c;
+}
+#controls #scale {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 77px;
+  gap: 3px;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+#scale strong {
+  font-size: 15px;
+  letter-spacing: 0.015em;
+  font-weight: 600;
+}
+#scale span {
+  color: #e9c88d;
+  font-size: 9px;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+}
+#controls hr {
+  height: 24px;
+  margin: 0 4px;
+}
+#controls button.options {
+  background: #e8c48614;
+}
+#controls .options svg:last-child {
+  transform: rotate(180deg);
+}
+#controls .options[aria-expanded='true'] svg:last-child {
+  transform: none;
+}
+#controls .spin {
+  width: 80px;
+}
+#controls .spin[aria-pressed='true'],
+#controls button.options[aria-expanded='true'] {
+  background: #e8c486;
+  color: #102024;
+}
+#controls .spin[aria-pressed='true'] svg,
+#controls button.options[aria-expanded='true'] svg {
+  color: inherit;
+}
+#hint,
+.regional #hint {
+  bottom: 15px;
+  left: var(--center);
+  font-size: 12px;
+  white-space: nowrap;
+}
+#wait {
+  z-index: 6;
+}
+#compass {
+  position: absolute;
+  left: calc(-1 * var(--center) + 50% + 24px);
+  bottom: -12px;
+  border-radius: 50%;
+  width: 112px;
+  height: 112px;
+  display: grid;
+  place-items: center;
+}
+#compass button {
+  position: absolute;
+  padding: 0;
+  min-height: 0;
+  min-width: 0;
+  width: 36px;
+  height: 29px;
+  border-radius: 50%;
+}
+#compass button:first-child {
+  top: 0;
+  transform: rotate(180deg);
+}
+#compass button:nth-child(2) {
+  left: 0;
+  width: 29px;
+  height: 36px;
+}
+#compass button:nth-child(3) {
+  width: 53px;
+  height: 53px;
+  border-radius: 50%;
+}
+#compass button:nth-child(4) {
+  right: 0;
+  width: 29px;
+  height: 36px;
+}
+#compass button:last-child {
+  bottom: 0;
+}
+#compass button:nth-child(3):hover {
+  background: #fff1;
+}
+#camera {
+  position: absolute;
+  width: 330px;
+  max-width: calc(100vw - 24px);
+  right: 0;
+  bottom: calc(100% + 10px);
+  padding: 16px 18px 19px;
+  border-radius: 15px;
+  background: #0e1c23fa;
+  overflow: auto;
+  overscroll-behavior: contain;
+  max-height: calc(100dvh - var(--dock) - 85px);
+  cursor: auto;
+  scrollbar-width: thin;
+}
+#camera .v-header,
+#camera .jump,
+#camera .v-range,
+#camera .light,
+#camera .layers,
+#camera .v-angles,
+#camera .gestures {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+#camera .v-header {
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+#camera .v-header button {
+  min-width: 30px;
+  min-height: 30px;
+  height: 30px;
+  padding: 0;
+}
+#camera h2 {
+  font-size: 27px;
+}
+#camera .jump {
+  padding-left: 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #ffffff05;
+  margin: 13px 0;
+}
+#camera select {
+  max-width: 100%;
+  flex: 1;
+  background: transparent;
+  color: var(--cream);
+  height: 39px;
+  border: none;
+  cursor: pointer;
+  font-size: 13px;
+}
+#camera option,
+#camera optgroup {
+  background: #12232b;
+}
+#camera .v-range {
+  height: 38px;
+  justify-content: space-between;
+}
+#camera .v-range span {
+  width: 53px;
+}
+#camera .v-range output {
+  width: 38px;
+  text-align: right;
+  font-size: 12px;
+  color: var(--gold);
+  font-variant-numeric: tabular-nums;
+}
+#camera input[type='range'] {
+  accent-color: #edc78d;
+  cursor: pointer;
+  min-width: 0;
+  flex: 1;
+  touch-action: pan-y;
+  height: 27px;
+}
+#camera small {
+  margin: 17px 0 7px;
+  text-transform: uppercase;
+}
+#camera :is(.v-angles, .layers, .light) button {
+  font-size: 12px;
+  flex: 1;
+  padding: 0 3px;
+  gap: 5px;
+  border: 1px solid #e7d4a837;
+  height: 36px;
+}
+#camera .v-angles {
+  margin-top: 5px;
+}
+#camera .light button[aria-pressed='true'] {
+  background: #e8c486;
+  border-color: #fff1bd;
+  color: #102024;
+}
+#camera .light button[aria-pressed='true'] svg {
+  color: inherit;
+}
+#controls .map-layers[aria-expanded='true'] {
+  background: var(--gold);
+  color: var(--ink);
+}
+#controls .map-layers[aria-expanded='true'] svg {
+  color: inherit;
+}
+#controls #camera[data-mode='layers'] .v-camera,
+body:not(.regional) #camera[data-mode='menu'] .layer-list,
+.regional #controls > .map-layers {
+  display: none;
+}
+#camera .layers {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-top: 12px;
+}
+#camera .layers button {
+  display: flex;
+  padding: 7px;
+  gap: 5px;
+  height: 44px;
+  justify-content: flex-start;
+  background: #030a101f;
+  color: #b9c4c9;
+  font-size: 12px;
+}
+#camera .layers button span {
+  flex: 1;
+  text-align: left;
+}
+#camera .layers button[aria-pressed='true'] {
+  border-color: #e3c18d7a;
+  color: #fff4d7;
+  background: #e8c4860d;
+}
+#camera .layers button[aria-pressed='false'] svg {
+  color: #87969e;
+}
+#camera .layers button i {
+  border-radius: 16px;
+  width: 23px;
+  background: #46575f;
+  display: block;
+  padding: 2px;
+}
+#camera .layers button i::before {
+  content: '';
+  display: block;
+  background: #c8d2d7;
+  width: 10px;
+  height: 10px;
+  border-radius: 100%;
+}
+#camera .layers button[aria-pressed='true'] i {
+  background: var(--gold);
+}
+#camera .layers button[aria-pressed='true'] i::before {
+  background: #15242b;
+  transform: translateX(9px);
+}
+#camera .layers button:hover {
+  border-color: var(--gold);
+}
+#camera .layer-list p {
+  line-height: 1.55;
+  font-size: 12px;
+  color: #c5d1d2;
+  margin: 13px 0;
+}
+#camera .layer-actions {
+  display: flex;
+  gap: 8px;
+  border-top: 1px solid var(--line);
+  padding-top: 12px;
+}
+#camera .layer-actions button {
+  border: 1px solid var(--line);
+  height: 34px;
+  padding: 0 6px;
+  flex: auto;
+  font-size: 12px;
+}
+.regional #camera .layers {
+  grid-template-columns: 1fr;
+}
+.regional #camera .layers button {
+  height: 36px;
+}
+@media (min-width: 800px) and (max-width: 909px) {
+  #controls > .options span,
+  #controls > .spin span {
+    display: none;
+  }
+  #controls .spin {
+    width: 42px;
+  }
+}
+@media (max-width: 799px) {
+  #controls > .options span,
+  #controls > .map-layers span {
+    display: none;
+  }
+  #controls .map-layers {
+    background: #efce9220;
+  }
+  #controls #camera[data-mode='layers'] {
+    padding: 12px;
+    max-height: min(60dvh, calc(100dvh - var(--dock) - 74px));
+  }
+  #camera .layers button {
+    height: 40px;
+  }
+  #camera .layer-list p {
+    margin: 8px 0;
+  }
+  #camera .layer-actions {
+    padding-top: 8px;
+  }
+}
+@media (max-width: 359px) {
+  #controls .layers button {
+    font-size: 11px;
+    padding: 5px;
+  }
+  #controls .layers svg {
+    width: 14px;
+  }
+  #controls .map-layers,
+  #controls > .options {
+    min-width: 31px;
+    padding: 0 5px;
+  }
+  #controls #scale {
+    width: 56px;
+  }
+  #controls > hr {
+    margin: 0 1px;
+  }
+}
+#camera .gestures {
+  border-top: 1px solid #e7d4a824;
+  margin-top: 17px;
+  padding-top: 13px;
+  font-size: 11px;
+  color: #bcc8c9;
+  letter-spacing: -0.08px;
+}
+#controls:focus-visible,
+#controls :focus-visible {
+  outline: 2px solid #ffdc9e;
+  outline-offset: 1px;
+}
+.regional #camera .global {
+  display: none;
+}
+.pin.world-site {
+  font-size: 15px;
+  padding: 3px 8px;
+  min-height: 27px;
+  box-shadow: 0 2px 6px #05131e66;
+}
+.pin.world-site.city {
+  color: #fff4db;
+  border-color: #ffdc95a8;
+}
+body[data-detail='World'] .pin.people {
+  padding: 5px 10px;
+  border-radius: 20px;
+  gap: 6px;
+}
+body[data-detail='World'] .pin.people b {
+  font-size: 15px;
+}
+body[data-detail='World'] .pin.people :is(small, img),
+body[data-detail='Realms'] .pin.people .capital,
+body:is([data-detail='Cities'], [data-detail='Landmarks'], [data-detail='Routes']) .pin.people .sovereign {
+  display: none;
+}
+@media (min-width: 800px) {
+  #camera {
+    right: calc(var(--center) + 50% - 100vw + 24px);
+    bottom: calc(50dvh - var(--dock) + 10px);
+    transform: translateY(50%);
+    max-height: calc(100dvh - 166px);
+  }
+  body:has(#camera:not([hidden])) aside {
+    visibility: hidden;
+  }
+}
+@media (max-width: 1099px) {
+  :root {
+    --center: 50vw;
+    --dock: 22px;
+  }
+  .regional {
+    --dock: 22px;
+  }
+  #compass {
+    bottom: 0;
+  }
+  #hint,
+  .regional #hint {
+    display: none;
+  }
+}
+@media (min-width: 800px) and (max-width: 1099px) {
+  .regional #compass {
+    display: none;
+  }
+  .regional #controls {
+    gap: 0;
+  }
+  .regional #controls button {
+    padding: 0 7px;
+  }
+}
+@media (max-width: 799px) {
+  :root,
+  .regional {
+    --center: 50vw;
+    --dock: 16px;
+  }
+  .regional {
+    --dock: 159px;
+  }
+  .regional.tracking {
+    --dock: min(43dvh, 325px);
+  }
+  .regional.visiting {
+    --dock: min(246px, 38dvh);
+  }
+  #controls {
+    gap: 0;
+    padding: 4px;
+    max-width: calc(100vw - 12px);
+    bottom: var(--dock);
+  }
+  #controls > button {
+    padding: 0 8px;
+    min-width: 37px;
+  }
+  #controls .spin {
+    width: 40px;
+  }
+  #controls .spin span,
+  #controls .tilt span,
+  #controls .options svg:last-child {
+    display: none;
+  }
+  #controls #scale {
+    width: 69px;
+  }
+  #controls hr {
+    margin: 0 3px;
+  }
+  #compass {
+    bottom: calc(100% + 14px);
+    left: 0;
+    width: 54px;
+    height: 54px;
+  }
+  #compass button:not(:nth-child(3)) {
+    display: none;
+  }
+  #controls #camera {
+    left: 50%;
+    transform: translateX(-50%);
+    right: auto;
+  }
+  #camera .gestures {
+    display: none;
+  }
+  #controls #camera {
+    padding: 10px 14px 14px;
+    max-height: min(45dvh, calc(100dvh - var(--dock) - 77px));
+  }
+  #camera .v-header {
+    margin-bottom: 4px;
+  }
+  #camera .jump {
+    margin: 5px 0;
+  }
+  #camera .v-range {
+    height: 33px;
+  }
+  #camera h2 {
+    font-size: 23px;
+  }
+  #camera small {
+    margin: 9px 0 4px;
+  }
+  .pin.world-site {
+    font-size: 13px;
+    padding: 2px 5px;
+  }
+  .regional #compass {
+    display: none;
+  }
+}
+@media (max-width: 370px) {
+  #controls > button {
+    min-width: 32px;
+    padding: 0 6px;
+  }
+  #controls .spin {
+    width: 32px;
+  }
+  #controls .options span {
+    display: none;
+  }
+  #camera {
+    padding: 12px;
+  }
+  #camera :is(.v-angles, .layers, .light) button {
+    font-size: 11px;
+  }
+}
+@media (max-height: 510px) {
+  #compass,
+  #hint,
+  .regional #hint {
+    display: none;
+  }
+  #controls #camera {
+    max-height: calc(100dvh - 83px);
+  }
+  #camera .gestures {
+    display: none;
+  }
+  body:not(.regional) {
+    --dock: 8px;
+  }
+  .regional {
+    --dock: 8px;
+  }
+}
+@media (max-width: 799px) and (max-height: 510px) {
+  .regional #controls {
+    bottom: calc(min(42dvh, 149px) + 5px);
+  }
+  .regional #controls #camera,
+  .regional #controls #camera[data-mode='layers'] {
+    bottom: 0;
+    max-height: calc(100dvh - 20px);
+  }
+  .regional #controls:has(#camera:not([hidden])) {
+    bottom: 9px;
+  }
+  .regional:has(#camera:not([hidden])) aside {
+    visibility: hidden;
+  }
+}
+
+/* Sailing times sit on the lane. The selected label points at the course
+   so both short ferries and long crossings stay visible underneath it. */
+#camera .voyage-list {
+  color: var(--gold);
+  border-color: #dbb77180;
+  margin-bottom: 6px;
+}
+#camera .voyage-list select {
+  min-width: 0;
+  color: var(--cream);
+}
+#camera .voyage-list + p {
+  margin-top: 6px;
+}
+.sailing-time {
+  position: absolute;
+  top: 0;
+  left: 0;
+  padding: 3px 6px;
+  min-height: 24px;
+  gap: 4px;
+  font:
+    600 11px/1.1 Inter,
+    sans-serif;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.1px;
+  color: #fff3d4;
+  border: 1px solid #e3c1819c;
+  border-radius: 12px;
+  background: #0a2634;
+  box-shadow: 0 1px 5px #0318258c;
+}
+.sailing-time svg {
+  color: #f2cd84;
+}
+.sailing-time.selected {
+  width: 224px;
+  height: 132px;
+  padding: 8px 11px;
+  border: 1px solid #ffcf78;
+  border-radius: 12px;
+  background: linear-gradient(160deg, #123446, #071b26);
+  box-shadow: 0 4px 16px #01162485, inset 0 0 0 3px #f4d2960d;
+  z-index: 1;
+  pointer-events: auto;
+  color: #c6d9df;
+  font-weight: 500;
+}
+.passage-title, .passage-ship, .passage-eta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.passage-title {
+  height: 21px;
+}
+.passage-title strong {
+  font: 17px/1 Book;
+  color: var(--cream);
+}
+.passage-title button {
+  min-width: 28px;
+  min-height: 28px;
+  margin-right: -6px;
+}
+.passage-water, .passage-watch {
+  line-height: 16px;
+  color: #b4cbd2;
+}
+.passage-ship {
+  margin: 4px 0;
+  gap: 7px;
+}
+.passage-ship img {
+  width: 48px;
+  height: 32px;
+  border-radius: 5px;
+}
+.passage-ship select {
+  min-width: 0;
+  flex: 1;
+  height: 32px;
+  cursor: pointer;
+  font: 600 12px Inter, sans-serif;
+  color: var(--cream);
+  background: #193e4e;
+  padding: 0 5px;
+  border-radius: 6px;
+  border: 1px solid #91b6bf66;
+}
+.passage-eta {
+  height: 22px;
+  font-size: 12px;
+}
+.passage-eta b {
+  font: 700 14px/1 Inter;
+  color: #ffd178;
+}
+.sailing-time.compact-eta {
+  --half-width: 102px;
+  --half-height: 33px;
+  width: 204px;
+  height: 66px;
+  padding: 5px 8px;
+}
+.compact-eta .passage-title strong {
+  font-size: 15px;
+}
+.compact-eta .passage-water,
+.compact-eta .passage-ship img,
+.compact-eta .passage-watch {
+  display: none;
+}
+.compact-eta .passage-ship {
+  width: 106px;
+  margin: 2px 0;
+}
+.compact-eta select {
+  height: 28px;
+  font-size: 11px;
+  padding: 0;
+}
+.compact-eta .passage-eta {
+  position: absolute;
+  right: 8px;
+  top: 34px;
+  flex-direction: column;
+  align-items: flex-end;
+  font-size: 10px;
+}
+.compact-eta .passage-eta b {
+  font-size: 11px;
+}
+.sailing-time.selected i {
+  position: absolute;
+  height: 1px;
+  width: var(--reach);
+  left: 50%;
+  top: 50%;
+  background: #ffce75;
+  box-shadow: 0 1px 3px #01162485;
+  transform-origin: left center;
+  pointer-events: none;
+}
+.sailing-time.selected i::after {
+  content: '';
+  position: absolute;
+  right: -3px;
+  top: -3px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px #0e2331;
+  background: #ffcb62;
+}
+.sailing-time[data-side='above'] i {
+  transform: rotate(90deg) translateX(var(--half-height, 66px));
+}
+.sailing-time[data-side='below'] i {
+  transform: rotate(-90deg) translateX(var(--half-height, 66px));
+}
+.sailing-time[data-side='left'] i {
+  transform: translateX(var(--half-width, 112px));
+}
+.sailing-time[data-side='right'] i {
+  transform: rotate(180deg) translateX(var(--half-width, 112px));
+}
+@media (max-width: 799px) {
+  .sailing-time:not(.selected) svg {
+    display: none;
+  }
+}
+button.sailing-time:not(:disabled):hover,
+button.sailing-time:focus-visible {
+  border-color: #ffcf78;
+  color: #ffdf97;
+  background: #133f52;
+}
+
+/* Land journeys. Keep labels short enough for a road between two towns. */
+.road-time,
+.to-site,
+.road-summary,
+.road-key,
+.road-compare {
+  font-variant-numeric: tabular-nums;
+}
+.road-time {
+  position: absolute;
+  left: 0;
+  top: 0;
+  min-height: 26px;
+  padding: 3px 8px;
+  font: 600 11px/1 Inter;
+  color: #fff3d4;
+  gap: 3px;
+  border-radius: 14px;
+  border: 1px solid #dcb277b8;
+  box-shadow: 0 2px 6px #160f0870;
+  background: #271f17f5;
+}
+.road-time svg,
+.to-site svg,
+.road-key svg,
+.road-compare svg {
+  color: #f0c779;
+}
+.road-time svg + svg,
+.to-site svg + svg,
+.road-summary svg + svg {
+  margin-left: 5px;
+}
+.road-time.selected,
+button.road-time:not(:disabled):hover {
+  background: #4a2d0c;
+  border-color: #ffcb62;
+  color: white;
+}
+.from-site {
+  padding: 10px 0 5px;
+  border-block: 1px solid var(--line);
+  margin: 8px 0 4px;
+}
+.from-site .to-site {
+  display: flex;
+  padding: 1px 3px;
+  gap: 4px;
+  width: 100%;
+  color: #fff0cf;
+  font-size: 12px;
+}
+.to-site span {
+  flex: 1;
+  text-align: left;
+  font: 17px/1.1 Book;
+  white-space: normal;
+}
+.regional .tabs button {
+  padding-inline: 5px;
+}
+.road-key {
+  padding: 9px 8px;
+  font-size: 12px;
+  border-bottom: 1px solid var(--line);
+}
+.road-key span,
+.road-summary,
+.road-stops,
+.road-card > div:first-child {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.road-key span {
+  padding-bottom: 4px;
+}
+.road-key b,
+.road-summary i {
+  margin-left: auto;
+  color: #f8d59c;
+  font-weight: 500;
+  font-style: normal;
+}
+.road-key p {
+  margin: 2px 0 0;
+  font-size: 11px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+.road-list .entry.road-row {
+  padding: 12px 9px;
+  gap: 7px;
+}
+.road-list .road-row b {
+  font-size: 18px;
+}
+.road-summary {
+  margin-top: 6px;
+  font-size: 12px;
+  color: #f9e9c8;
+}
+.road-summary i {
+  color: var(--muted);
+  padding-right: 4px;
+}
+.road-card {
+  background: linear-gradient(140deg, #5f472742, #6244291c);
+  border: 1px solid #e8ba6e65;
+  border-radius: 9px;
+  padding: 9px 11px 12px;
+  margin: 6px 0;
+}
+.road-card > div:first-child {
+  justify-content: space-between;
+}
+.road-card > div:first-child button {
+  min-height: 26px;
+  min-width: 26px;
+  padding: 0;
+}
+.road-card h3 {
+  font: 24px/1.1 Book;
+  margin: 2px 0 10px;
+}
+.road-compare {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  padding-block: 9px;
+  border-block: 1px solid var(--line);
+}
+.road-compare span {
+  display: grid;
+  grid-template-columns: 28px auto;
+  align-items: center;
+  font-size: 11px;
+  color: var(--muted);
+}
+.road-compare svg {
+  grid-row: span 2;
+}
+.road-compare b {
+  margin-top: 3px;
+  font: 21px/1.1 Book;
+  color: var(--cream);
+}
+.road-stops {
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+.road-stops button {
+  flex: 1;
+  gap: 5px;
+  font-size: 12px;
+  border: 1px solid #e8ba6e65;
+}
+@media (max-width: 799px) {
+  .regional.travelling {
+    --dock: calc(min(41dvh, 310px) + 16px);
+  }
+  .regional.travelling #controls {
+    bottom: var(--dock);
+  }
+  .regional.travelling:not(.drawer) aside {
+    max-height: min(41dvh, 310px);
+  }
+  .regional.travelling:not(.drawer) .scroll:not(:has(.story)) {
+    display: block;
+  }
+  .regional.visiting .from-site small {
+    display: block;
+  }
+  .road-card {
+    margin: 0 0 5px;
+    padding: 6px 10px 9px;
+  }
+  .road-card h3 {
+    margin: 0 0 6px;
+    font-size: 21px;
+  }
+  .road-compare {
+    padding-block: 6px;
+  }
+  .road-stops {
+    margin-top: 6px;
+  }
+}
+@media (max-width: 399px) {
+  .regional:not(.drawer, .visiting) .ruler {
+    padding-inline: 7px;
+    gap: 5px;
+    --face: 30px;
+  }
+  .regional:not(.drawer) .tabs button {
+    padding-inline: 3px;
+  }
+}
+@media (max-width: 354px) {
+  .regional:not(.drawer) .ruler img {
+    display: none;
+  }
+}
+@media (max-width: 799px) and (max-height: 545px) {
+  .road-card {
+    padding-block: 0 5px;
+  }
+  .road-card h3 {
+    font-size: 19px;
+    margin-bottom: 4px;
+  }
+  .road-compare {
+    padding-block: 3px;
+  }
+  .road-compare b {
+    font-size: 18px;
+  }
+  .road-stops {
+    margin-top: 4px;
+  }
+  .road-stops button {
+    min-height: 30px;
+  }
+}
